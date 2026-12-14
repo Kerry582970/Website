@@ -1,0 +1,486 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đời sống, Tài chính &amp; Nhà trọ — UniNexo</title>
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="uninexo-gsc-verified-2026">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/life.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout" id="dashboardLayout">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="dashboard-sidebar" id="dashboardSidebar" aria-label="Điều hướng chính"></aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-header">
+        <div class="header-left">
+          <button type="button" class="sidebar-toggle-mobile" id="sidebarToggleMobile" aria-label="Mở menu điều hướng">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <nav class="breadcrumb" aria-label="Đường dẫn">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="dashboard.html" class="breadcrumb-link"><i class="fa-solid fa-house"></i> Tổng quan</a></li>
+              <li class="breadcrumb-item" aria-hidden="true"><span class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></span></li>
+              <li class="breadcrumb-item"><span class="breadcrumb-current">Đời sống &amp; Tài chính</span></li>
+            </ol>
+          </nav>
+          <div class="header-search" id="headerSearch">
+            <span class="header-search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="search" class="header-search-input" placeholder="Tìm nhà trọ, ở ghép, chợ sinh viên... (Enter mở AI)" aria-label="Tìm kiếm toàn cục">
+            <span class="header-search-shortcut">Ctrl K</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="notification-wrapper" id="notificationWrapper">
+            <button type="button" class="header-icon-btn notification-trigger" id="notificationBtn" aria-label="Thông báo" aria-expanded="false">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notification-badge">2</span>
+            </button>
+            <div class="notification-panel" id="notificationPanel">
+              <div class="notification-panel-header">
+                <span class="notification-panel-title">Đời sống sinh viên</span>
+                <button type="button" class="notification-mark-read" id="markAllReadBtn">Đánh dấu đã đọc</button>
+              </div>
+              <div class="notification-list">
+                <div class="notification-item unread">
+                  <span class="notification-icon coral"><i class="fa-solid fa-wallet"></i></span>
+                  <div class="notification-body">
+                    <p class="notification-text">Kiểm tra hạn mức <strong>Hũ sinh viên</strong> cuối tháng để tránh cháy túi.</p>
+                    <span class="notification-time">Vừa cập nhật</span>
+                  </div>
+                </div>
+                <div class="notification-item unread">
+                  <span class="notification-icon mint"><i class="fa-solid fa-house"></i></span>
+                  <div class="notification-body">
+                    <p class="notification-text">Có <strong>3 phòng trọ mới</strong> bán kính dưới 1.5km quanh <span data-user-university>trường</span>.</p>
+                    <span class="notification-time">1 giờ trước</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-wrapper" id="profileWrapper">
+            <button type="button" class="profile-trigger" id="profileBtn" aria-expanded="false" aria-haspopup="menu">
+              <span class="avatar-status">
+                <span class="avatar avatar-sm" data-user-initials>CM</span>
+                <span class="status-dot status-online"></span>
+              </span>
+              <span class="profile-trigger-info">
+                <span class="profile-trigger-name" data-user-short-name>Sinh viên</span>
+                <span class="profile-trigger-role" data-user-role>Sinh viên</span>
+              </span>
+              <i class="fa-solid fa-chevron-down profile-chevron"></i>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" role="menu">
+              <div class="profile-dropdown-header">
+                <span class="avatar" data-user-initials>CM</span>
+                <div>
+                  <div class="profile-dropdown-name" data-user-name>Sinh viên</div>
+                  <div class="profile-dropdown-email" data-user-email>sinhvien@UniNexo.edu.vn</div>
+                </div>
+              </div>
+              <div class="profile-dropdown-menu">
+                <a href="dashboard.html" class="profile-dropdown-item"><i class="fa-solid fa-house"></i> Bảng điều khiển</a>
+                <a href="support.html#settings-hub" class="profile-dropdown-item"><i class="fa-solid fa-user-gear"></i> Hồ sơ đa trường</a>
+                <div class="profile-dropdown-divider"></div>
+                <a href="login.html" class="profile-dropdown-item danger" data-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <section class="page-header p-6 rounded-lg" style="background:linear-gradient(135deg, rgba(255,214,110,0.22), rgba(41,198,174,0.1)); border:1px solid rgba(255,214,110,0.5);">
+          <div class="page-header-info">
+            <span class="eyebrow" style="color:#9A6B00;"><i class="fa-solid fa-compass"></i> Trung tâm Đời sống Sinh viên</span>
+            <h1 class="page-title">Tài chính Hũ SV, VietQR, Nhà trọ &amp; Chợ .edu.vn</h1>
+            <p class="page-subtitle">Ghi chi tiêu 5 giây kiểu nhắn tin, chia tiền phòng &amp; VietQR tại bàn, lọc phòng trọ 1–5km và vòng quay Trưa nay ăn gì.</p>
+          </div>
+        </section>
+
+        <div class="life-subtabs flex flex-col gap-4">
+          <div class="subtabs-bar" role="tablist">
+            <button type="button" class="subtab-btn active" data-tab="finance-hub"><i class="fa-solid fa-wallet"></i> Hũ sinh viên &amp; VietQR</button>
+            <button type="button" class="subtab-btn" data-tab="housing-hub"><i class="fa-solid fa-house-chimney"></i> Nhà trọ &amp; Ở ghép</button>
+            <button type="button" class="subtab-btn" data-tab="market-hub"><i class="fa-solid fa-store"></i> Chợ .edu.vn &amp; Carpool</button>
+            <button type="button" class="subtab-btn" data-tab="food-wheel-section"><i class="fa-solid fa-utensils"></i> Trưa nay ăn gì?</button>
+          </div>
+
+          <!-- Tab 1: Finance Jars, 5s Chat Logger, VietQR, Room Bills -->
+          <section class="subtab-panel active" id="finance-hub">
+            <div class="quick-stats-grid mb-4" style="grid-template-columns: repeat(3, minmax(0,1fr));">
+              <article class="quick-stat-card mint">
+                <div class="quick-stat-icon"><i class="fa-solid fa-arrow-down"></i></div>
+                <div class="quick-stat-body">
+                  <div class="quick-stat-label">Tổng thu nhập tháng</div>
+                  <div class="quick-stat-value" id="lifeTotalIncome">3,800,000đ</div>
+                </div>
+              </article>
+              <article class="quick-stat-card coral">
+                <div class="quick-stat-icon"><i class="fa-solid fa-arrow-up"></i></div>
+                <div class="quick-stat-body">
+                  <div class="quick-stat-label">Tổng đã chi tiêu</div>
+                  <div class="quick-stat-value" id="lifeTotalExpense">2,350,000đ</div>
+                </div>
+              </article>
+              <article class="quick-stat-card">
+                <div class="quick-stat-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+                <div class="quick-stat-body">
+                  <div class="quick-stat-label">Số dư hiện tại</div>
+                  <div class="quick-stat-value" id="lifeNetBalance">1,450,000đ</div>
+                </div>
+              </article>
+            </div>
+
+            <div class="dashboard-grid mb-4">
+              <!-- Left: 5s Logger + Hũ sinh viên -->
+              <div class="widget-card widget-span-7">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon sunshine"><i class="fa-solid fa-bolt"></i></span>
+                    <div>
+                      <h2 class="widget-title">Ghi chi tiêu 5 giây &amp; &ldquo;Hũ sinh viên&rdquo;</h2>
+                      <p class="widget-subtitle">Nhắn tin nhanh <code>cơm trưa 30k</code> hoặc <code>in đề cương 15k</code> để hệ thống tự phân loại</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-4">
+                  <form id="lifeChatExpenseForm" class="flex gap-2">
+                    <input type="text" id="lifeChatExpenseInput" class="form-control" placeholder='Gõ nhanh VD: "bún bò 35k", "xăng xe 50k", "photo sách 20k"...' required>
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Ghi 5s</button>
+                  </form>
+
+                  <div id="lifeBurnoutAlert" class="alert alert-success"></div>
+
+                  <div class="flex items-center justify-between flex-wrap gap-2">
+                    <strong class="text-small">Hạn mức ngân sách tháng (VNĐ):</strong>
+                    <div class="flex gap-2">
+                      <input type="number" id="monthlyBudgetLimitInput" class="form-control" value="3000000" step="100000" style="max-width:160px;">
+                      <button type="button" id="saveBudgetLimitBtn" class="btn btn-outline-neutral btn-sm">Lưu hạn mức</button>
+                    </div>
+                  </div>
+
+                  <div class="grid-2" id="studentJarsGrid" style="gap:12px;"></div>
+
+                  <hr class="m-0">
+                  <form id="lifeDetailTxForm" class="grid-4" style="gap:8px;">
+                    <input type="text" id="txDescInput" class="form-control" placeholder="Khoản thu / chi..." required>
+                    <input type="number" id="txAmountInput" class="form-control" placeholder="Số tiền (VNĐ)" required>
+                    <select id="txCategorySelect" class="form-select">
+                      <option value="Ăn uống">Ăn uống</option>
+                      <option value="Nhà trọ">Nhà trọ</option>
+                      <option value="Học tập">Học tập</option>
+                      <option value="Đi lại">Đi lại</option>
+                      <option value="Khác">Khác</option>
+                    </select>
+                    <div class="flex gap-2">
+                      <select id="txTypeSelect" class="form-select"><option value="expense">Chi</option><option value="income">Thu</option></select>
+                      <button type="submit" class="btn btn-secondary btn-sm">Thêm</button>
+                    </div>
+                  </form>
+
+                  <div class="mini-list" id="lifeTransactionList"></div>
+                </div>
+              </div>
+
+              <!-- Right: VietQR Split Bill at the Table -->
+              <div class="widget-card widget-span-5">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon"><i class="fa-solid fa-qrcode"></i></span>
+                    <div>
+                      <h2 class="widget-title">Chia tiền nhóm &amp; Mã VietQR</h2>
+                      <p class="widget-subtitle">Chia hóa đơn ăn trưa/trà sữa và tạo QR chuyển khoản tại bàn</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <div class="form-row">
+                    <div class="form-group m-0">
+                      <label class="form-label text-xs" for="qrBillTotal">Tổng hóa đơn (đ)</label>
+                      <input type="number" id="qrBillTotal" class="form-control" value="180000" step="1000">
+                    </div>
+                    <div class="form-group m-0">
+                      <label class="form-label text-xs" for="qrBillPeople">Số người chia</label>
+                      <input type="number" id="qrBillPeople" class="form-control" value="4" min="1" max="30">
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group m-0">
+                      <label class="form-label text-xs" for="qrBankCode">Ngân hàng</label>
+                      <select id="qrBankCode" class="form-select">
+                        <option value="MB">MB Bank</option>
+                        <option value="TCB">Techcombank</option>
+                        <option value="VCB">Vietcombank</option>
+                        <option value="TPB">TPBank</option>
+                        <option value="BIDV">BIDV</option>
+                      </select>
+                    </div>
+                    <div class="form-group m-0">
+                      <label class="form-label text-xs" for="qrBankAccount">Số tài khoản</label>
+                      <input type="text" id="qrBankAccount" class="form-control" value="0987654321">
+                    </div>
+                  </div>
+                  <input type="text" id="qrBillNote" class="form-control" value="Chia tien com trua UniNexo" placeholder="Nội dung chuyển khoản">
+                  <div class="vietqr-card" id="vietqrPreviewBox"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Roommate Bills & Chore Split -->
+            <div class="dashboard-grid">
+              <section class="widget-card widget-span-7">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon mint"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                    <div>
+                      <h2 class="widget-title">Sổ chia tiền phòng trọ (Điện, Nước, Wifi)</h2>
+                      <p class="widget-subtitle">Tự chia đều theo đầu người và nhắc đóng tiền định kỳ</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <form id="roomBillForm" class="flex gap-2 flex-wrap">
+                    <input type="text" id="rbTitleInput" class="form-control" style="flex:2 1 160px;" placeholder="Tên hóa đơn (VD: Tiền điện tháng 12)" required>
+                    <input type="number" id="rbTotalInput" class="form-control" style="flex:1 1 110px;" placeholder="Tổng tiền" required>
+                    <input type="number" id="rbPeopleInput" class="form-control" style="max-width:90px;" value="3" min="1" title="Số người ở">
+                    <button type="submit" class="btn btn-secondary btn-sm">Chia tiền</button>
+                  </form>
+                  <div class="mini-list" id="roomBillsList"></div>
+                </div>
+              </section>
+
+              <section class="widget-card widget-span-5">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon lavender"><i class="fa-solid fa-broom"></i></span>
+                    <div>
+                      <h2 class="widget-title">Lịch chia việc phòng trọ</h2>
+                      <p class="widget-subtitle">Theo dõi phân công dọn dẹp hằng tuần</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body">
+                  <ul class="task-list" id="roomChoresList"></ul>
+                </div>
+              </section>
+            </div>
+
+            <!-- Mục tiêu Tiết kiệm Sinh viên -->
+            <section class="widget-card mt-4" id="savings-goals-card">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon sunshine"><i class="fa-solid fa-piggy-bank"></i></span>
+                  <div>
+                    <h2 class="widget-title">Mục tiêu Tiết kiệm Sinh viên (Savings Goals)</h2>
+                    <p class="widget-subtitle">Tích lũy từng khoản nhỏ cho Laptop, lệ phí thi IELTS/TOEIC hoặc chuyến đi tốt nghiệp</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body flex flex-col gap-4">
+                <form id="savingsGoalForm" class="flex gap-2 flex-wrap">
+                  <input type="text" id="sgTitleInput" class="form-control" style="flex:2 1 180px;" placeholder="Tên mục tiêu (VD: Quỹ thi IELTS)" required>
+                  <input type="number" id="sgTargetInput" class="form-control" style="flex:1 1 140px;" placeholder="Số tiền mục tiêu (VNĐ)" step="100000" required>
+                  <button type="submit" class="btn btn-primary btn-sm"><i class="fa-solid fa-plus"></i> Tạo quỹ</button>
+                </form>
+                <div class="grid-3" id="savingsGoalsGrid" style="gap:14px;"></div>
+              </div>
+            </section>
+          </section>
+
+          <!-- Tab 2: Housing Map (1-5km) & Roommate Lifestyle Matching -->
+          <section class="subtab-panel" id="housing-hub">
+            <div class="widget-card mb-4">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+                  <div>
+                    <h2 class="widget-title">Bản đồ Nhà trọ sinh viên quanh trường (1–5 km)</h2>
+                    <p class="widget-subtitle">Minh bạch giá điện/nước nhà nước, tình trạng ngập nước, giờ giấc tự do &amp; review từ SV từng ở</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body grid-3" style="gap:12px;">
+                <select id="housingUniFilter" class="form-select">
+                  <option value="all">Tất cả Trường ĐH</option>
+                  <option value="Đại học Lạc Hồng">Gần ĐH Lạc Hồng</option>
+                  <option value="Đại học Bách khoa TP.HCM">Gần ĐH Bách khoa TP.HCM</option>
+                  <option value="Đại học Kinh tế TP.HCM (UEH)">Gần ĐH Kinh tế TP.HCM</option>
+                </select>
+                <select id="housingRadiusFilter" class="form-select">
+                  <option value="10">Tất cả bán kính</option>
+                  <option value="1">Bán kính ≤ 1 km</option>
+                  <option value="2">Bán kính ≤ 2 km</option>
+                  <option value="3">Bán kính ≤ 3 km</option>
+                  <option value="5">Bán kính ≤ 5 km</option>
+                </select>
+                <select id="housingPriceFilter" class="form-select">
+                  <option value="10000000">Mọi mức giá</option>
+                  <option value="1500000">Dưới 1.500.000đ</option>
+                  <option value="2500000">Dưới 2.500.000đ</option>
+                  <option value="3500000">Dưới 3.500.000đ</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid-2 mb-6" id="housingGrid" style="gap:16px;"></div>
+
+            <!-- Roommate Lifestyle Matching -->
+            <div class="widget-card">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon mint"><i class="fa-solid fa-people-roof"></i></span>
+                  <div>
+                    <h2 class="widget-title">Tìm bạn ở ghép hợp thói quen (Roommate Matching)</h2>
+                    <p class="widget-subtitle">Chọn thói quen sinh hoạt của bạn để tính % độ hợp với bạn cùng phòng</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body flex flex-col gap-4">
+                <div class="grid-4" style="gap:10px;">
+                  <select id="rmSleepPref" class="form-select">
+                    <option value="early">Giờ ngủ: Ngủ sớm (~22h30)</option>
+                    <option value="late">Giờ ngủ: Cú đêm (~01h00)</option>
+                  </select>
+                  <select id="rmTidyPref" class="form-select">
+                    <option value="high">Ngăn nắp: Rất gọn gàng</option>
+                    <option value="normal">Ngăn nắp: Thoải mái</option>
+                  </select>
+                  <select id="rmCookPref" class="form-select">
+                    <option value="often">Nấu ăn: Hay nấu tại phòng</option>
+                    <option value="rare">Nấu ăn: Ít nấu / Ăn ngoài</option>
+                  </select>
+                  <select id="rmBudgetPref" class="form-select">
+                    <option value="low">Ngân sách: &lt; 1.5 triệu</option>
+                    <option value="mid">Ngân sách: 1.5 – 2.5 triệu</option>
+                  </select>
+                </div>
+                <div class="mini-list" id="roommateMatchList"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tab 3: Verified .edu.vn Marketplace & Carpool -->
+          <section class="subtab-panel" id="market-hub">
+            <div class="widget-card mb-4">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon coral"><i class="fa-solid fa-store"></i></span>
+                  <div>
+                    <h2 class="widget-title">Chợ Pass đồ cũ &amp; Thuê đồ sự kiện (Xác thực .edu.vn)</h2>
+                    <p class="widget-subtitle">Trao đổi giáo trình, Casio, đồ gia dụng hoặc thuê áo dài/vest kỷ yếu an toàn nội bộ</p>
+                  </div>
+                </div>
+                <select id="marketCatFilter" class="form-select" style="max-width:210px;">
+                  <option value="all">Tất cả danh mục</option>
+                  <option value="pass">📚 Pass đồ cũ sinh viên</option>
+                  <option value="rent">👔 Thuê đồ sự kiện / Kỷ yếu</option>
+                </select>
+              </div>
+              <form id="marketAddForm" class="widget-body flex gap-2 flex-wrap">
+                <select id="mkCatInput" class="form-select" style="max-width:170px;">
+                  <option value="pass">Pass đồ cũ</option>
+                  <option value="rent">Cho thuê đồ sự kiện</option>
+                </select>
+                <input type="text" id="mkTitleInput" class="form-control" style="flex:2 1 200px;" placeholder="Tên món đồ (VD: Giáo trình Triết học, Vest nam...)" required>
+                <input type="number" id="mkPriceInput" class="form-control" style="max-width:140px;" placeholder="Giá (VNĐ)" required>
+                <button type="submit" class="btn btn-primary btn-sm"><i class="fa-solid fa-plus"></i> Đăng tin .edu.vn</button>
+              </form>
+            </div>
+
+            <div class="grid-2 mb-6" id="marketplaceGrid" style="gap:16px;"></div>
+
+            <!-- Campus Carpool -->
+            <div class="widget-card">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon"><i class="fa-solid fa-car-side"></i></span>
+                  <div>
+                    <h2 class="widget-title">Ghép chuyến đi học / Về quê (Campus Carpool)</h2>
+                    <p class="widget-subtitle">Đi chung xe cùng tuyến đi học hằng ngày hoặc cùng quê dịp lễ, Tết để tiết kiệm chi phí</p>
+                  </div>
+                </div>
+                <select id="carpoolTypeFilter" class="form-select" style="max-width:180px;">
+                  <option value="all">Tất cả chuyến</option>
+                  <option value="daily">Đi học hằng ngày</option>
+                  <option value="holiday">Về quê dịp Lễ / Tết</option>
+                </select>
+              </div>
+              <div class="widget-body flex flex-col gap-3">
+                <form id="carpoolForm" class="grid-4" style="gap:8px;">
+                  <select id="cpTypeInput" class="form-select">
+                    <option value="daily">Đi học hằng ngày</option>
+                    <option value="holiday">Về quê Lễ / Tết</option>
+                  </select>
+                  <input type="text" id="cpRouteInput" class="form-control" placeholder="Tuyến đường (Điểm đi → Đến)" required>
+                  <input type="text" id="cpTimeInput" class="form-control" placeholder="Thời gian khởi hành" required>
+                  <div class="flex gap-2">
+                    <input type="number" id="cpPriceInput" class="form-control" placeholder="Chia phí" value="15000">
+                    <button type="submit" class="btn btn-secondary btn-sm">Đăng</button>
+                  </div>
+                </form>
+                <div class="mini-list" id="carpoolList"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tab 4: "Trưa nay ăn gì?" Spinning Wheel -->
+          <section class="subtab-panel" id="food-wheel-section">
+            <div class="widget-card">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon sunshine"><i class="fa-solid fa-utensils"></i></span>
+                  <div>
+                    <h2 class="widget-title">Vòng quay &ldquo;Trưa nay ăn gì?&rdquo; quanh cổng trường</h2>
+                    <p class="widget-subtitle">Giải quyết câu hỏi kinh điển mỗi giờ tan học với tầm giá sinh viên 20k–35k</p>
+                  </div>
+                </div>
+                <select id="foodPriceFilter" class="form-select" style="max-width:190px;">
+                  <option value="all">Tất cả tầm giá (20k–35k)</option>
+                  <option value="under25">Tiết kiệm (≤ 28k)</option>
+                  <option value="25-35">Chuẩn bữa trưa (25k–35k)</option>
+                </select>
+              </div>
+              <div class="widget-body grid-2 items-center" style="gap:24px;">
+                <div class="text-center flex flex-col items-center gap-4">
+                  <div class="food-wheel-wrap">
+                    <div class="food-wheel-pointer"></div>
+                    <div class="food-wheel-canvas" id="foodWheelCanvas"></div>
+                  </div>
+                  <button type="button" class="btn btn-accent btn-lg" id="spinFoodWheelBtn">
+                    <i class="fa-solid fa-dice"></i> Quay chọn món ngay!
+                  </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                  <div id="foodWheelResult">
+                    <div class="alert alert-info">Nhấn <strong>Quay chọn món ngay!</strong> để vòng quay chọn giúp bạn một quán ngon gần cổng trường.</div>
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold text-muted mb-2">Các món ăn trong vòng quay hiện tại:</div>
+                    <div class="flex flex-wrap gap-2" id="foodSpotList"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
