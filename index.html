@@ -1,0 +1,1442 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UniNexo — Người bạn đồng hành trong cuộc sống đại học dành cho sinh viên Việt Nam. Tính điểm GPA, xếp thời khóa biểu, quản lý chi tiêu, tìm nhà trọ, việc làm và kho tài liệu miễn phí.">
+  <meta name="keywords" content="UniNexo, nền tảng sinh viên, tính điểm GPA đại học, xếp thời khóa biểu tín chỉ, tìm nhà trọ sinh viên, quản lý chi tiêu sinh viên, việc làm thực tập sinh viên, kho tài liệu đại học">
+  <meta name="author" content="UniNexo">
+  <title>UniNexo — Người Bạn Đồng Hành Trong Cuộc Sống Đại Học</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="google-site-verification" content="uninexo-gsc-verified-2026">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+  <!-- Canonical URL & Ngôn ngữ Việt Nam -->
+  <link rel="canonical" href="https://uninexo.vn/">
+  <link rel="alternate" hreflang="vi" href="https://uninexo.vn/">
+  <link rel="alternate" hreflang="x-default" href="https://uninexo.vn/">
+
+  <!-- Open Graph (Facebook, Zalo, Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="UniNexo">
+  <meta property="og:url" content="https://uninexo.vn/">
+  <meta property="og:title" content="UniNexo — Người Bạn Đồng Hành Trong Cuộc Sống Đại Học">
+  <meta property="og:description" content="Nền tảng toàn diện dành cho sinh viên Việt Nam: Tính GPA, xếp thời khóa biểu, quản lý chi tiêu, tìm nhà trọ, việc làm và kho tài liệu miễn phí.">
+  <meta property="og:image" content="https://uninexo.vn/assets/og-banner.png">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UniNexo — Người Bạn Đồng Hành Trong Cuộc Sống Đại Học">
+  <meta name="twitter:description" content="Học tập tốt hơn - Quản lý cuộc sống thông minh hơn - Kết nối cộng đồng sinh viên rộng lớn hơn.">
+  <meta name="twitter:image" content="https://uninexo.vn/assets/og-banner.png">
+
+  <!-- Schema.org JSON-LD (WebSite + WebApplication + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://uninexo.vn/#website",
+        "name": "UniNexo",
+        "alternateName": ["UniNexo Việt Nam", "UniNexo Sinh Viên"],
+        "url": "https://uninexo.vn/",
+        "inLanguage": "vi"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "UniNexo",
+        "url": "https://uninexo.vn/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "inLanguage": "vi",
+        "description": "Nền tảng hỗ trợ học tập và đời sống sinh viên Việt Nam: tính điểm GPA, giả lập thời khóa biểu, quản lý chi tiêu, tìm nhà trọ và kho tài liệu ôn thi.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "VND"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "UniNexo có những công cụ gì hỗ trợ sinh viên đại học?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UniNexo tích hợp 8 công cụ thiết yếu miễn phí cho sinh viên: giả lập thời khóa biểu tín chỉ, quản lý deadline bài tập, tính điểm GPA theo từng trường đại học, quản lý chi tiêu cá nhân, tìm phòng trọ gần trường, tìm việc làm và học bổng, kho tài liệu đề thi và cộng đồng học tập."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sinh viên sử dụng UniNexo có mất phí không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UniNexo hoàn toàn miễn phí cho sinh viên các trường đại học tại Việt Nam sử dụng các tiện ích học tập, tính GPA, quản lý tài chính và kết nối cộng đồng."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Be Vietnam Pro & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6.5.1 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Main Script -->
+  <script src="js/app.js" defer></script>
+
+  <!-- Landing Page Specific Enhancements -->
+  <style>
+    /* Hero Sky Blue to Fresh Mint Gradient & Decorative Shapes */
+    .hero-landing {
+      position: relative;
+      padding: calc(var(--header-height) + 56px) 0 88px;
+      background: linear-gradient(135deg, #2570E3 0%, #3984F5 48%, #29C6AE 100%);
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .hero-landing::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .hero-shape {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-shape-1 {
+      width: 480px;
+      height: 480px;
+      top: -160px;
+      right: -110px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+    }
+
+    .hero-shape-2 {
+      width: 360px;
+      height: 360px;
+      bottom: -140px;
+      left: -90px;
+      background: radial-gradient(circle, rgba(255, 214, 110, 0.26) 0%, rgba(255, 214, 110, 0) 70%);
+    }
+
+    .hero-shape-3 {
+      width: 180px;
+      height: 180px;
+      top: 22%;
+      left: 44%;
+      border: 24px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-shape-4 {
+      width: 96px;
+      height: 96px;
+      bottom: 14%;
+      right: 38%;
+      border-radius: 26px;
+      transform: rotate(24deg);
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .hero-landing .hero-badge {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(8px);
+      box-shadow: none;
+    }
+
+    .hero-landing .hero-title {
+      color: var(--white);
+    }
+
+    .hero-landing .hero-subtitle {
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .hero-btn-primary {
+      background-color: var(--white);
+      color: var(--primary);
+      border-color: var(--white);
+      box-shadow: 0 12px 28px rgba(17, 45, 92, 0.22);
+    }
+
+    .hero-btn-primary:hover {
+      background-color: var(--bg);
+      color: var(--primary-hover);
+      border-color: var(--bg);
+    }
+
+    .hero-btn-outline {
+      background-color: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+      border-color: var(--white);
+    }
+
+    .hero-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .hero-stat-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-stat-pill .hero-meta-value {
+      color: var(--white);
+      font-size: 1.375rem;
+      line-height: 1.2;
+    }
+
+    .hero-stat-pill .hero-meta-label {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.8125rem;
+      margin-top: 2px;
+      display: block;
+    }
+
+    /* Hero Preview Visual */
+    .hero-visual-wrap {
+      position: relative;
+      padding: 12px 0;
+    }
+
+    .hero-preview-card {
+      position: relative;
+      color: var(--text);
+    }
+
+    .hero-preview-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-preview-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border-light);
+    }
+
+    .hero-preview-item + .hero-preview-item {
+      margin-top: 10px;
+    }
+
+    .hero-preview-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-chip-top {
+      top: -12px;
+      right: -12px;
+      color: var(--text);
+      z-index: 2;
+    }
+
+    .hero-chip-bottom {
+      bottom: -14px;
+      left: -14px;
+      color: var(--text);
+      z-index: 2;
+    }
+
+    .mt-auto {
+      margin-top: auto;
+    }
+
+    .mr-1 {
+      margin-right: 4px;
+    }
+
+    /* Header Search Button & Mobile Actions */
+    .nav-search-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .nav-search-btn:hover {
+      background-color: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .nav-mobile-actions {
+      display: none;
+    }
+
+    /* Campus Directory Cards */
+    .university-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .university-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--text-light);
+      margin-top: 6px;
+      margin-bottom: 20px;
+    }
+
+    /* Career & Scholarship Split */
+    .opportunity-column {
+      background-color: var(--white);
+      border-radius: 20px;
+      padding: 28px;
+      border: 1px solid rgba(226, 232, 240, 0.85);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .opportunity-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .opportunity-card {
+      padding: 18px;
+      border-radius: 14px;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border-light);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .opportunity-card:hover {
+      transform: translateY(-2px);
+      background-color: var(--white);
+      border-color: rgba(57, 132, 245, 0.28);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .company-initial {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+
+    .meta-inline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.8125rem;
+      color: var(--text-light);
+      margin-top: 8px;
+    }
+
+    .meta-inline span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Student Community Layout */
+    .community-layout {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .community-stats-panel {
+      background: linear-gradient(155deg, #24344D 0%, #2E4B7C 100%);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .community-stat-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .community-stat-row + .community-stat-row {
+      margin-top: 12px;
+    }
+
+    /* Event Date Badge */
+    .event-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .event-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .event-date-badge {
+      width: 56px;
+      padding: 8px 6px;
+      border-radius: 12px;
+      background-color: var(--primary-soft);
+      color: var(--primary);
+      text-align: center;
+      font-family: var(--font-heading);
+      line-height: 1.1;
+      flex-shrink: 0;
+    }
+
+    .event-date-badge .day {
+      display: block;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .event-date-badge .month {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    /* Wellbeing Calming Lavender Section */
+    .section-wellbeing {
+      background: linear-gradient(135deg, #F7F4FF 0%, #EFE9FE 55%, #F4F8FF 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wellbeing-card {
+      border-color: rgba(169, 147, 245, 0.35);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .wellbeing-card:hover {
+      border-color: var(--lavender);
+      box-shadow: 0 12px 28px rgba(169, 147, 245, 0.22);
+    }
+
+    .wellbeing-banner {
+      background: linear-gradient(135deg, rgba(169, 147, 245, 0.18) 0%, rgba(57, 132, 245, 0.1) 100%);
+      border: 1px solid rgba(169, 147, 245, 0.3);
+      border-radius: 18px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Responsive Overrides */
+    @media (max-width: 1024px) {
+      .hero-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .community-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-chip-top,
+      .hero-chip-bottom {
+        display: none;
+      }
+
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .nav-mobile-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border-light);
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero-landing {
+        padding: calc(var(--header-height) + 36px) 0 56px;
+      }
+
+      .opportunity-column {
+        padding: 20px;
+      }
+
+      .community-stats-panel {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       01. HEADER (Fixed)
+       ======================================================================== -->
+  <header class="header navbar" id="mainHeader">
+    <div class="container">
+      <div class="navbar-inner">
+        <!-- Brand Logo -->
+        <a href="index.html" class="navbar-brand" aria-label="UniNexo Trang chủ">
+          <img src="assets/logo.svg" alt="UniNexo" class="cm-brand-svg">
+          <span>UniNexo</span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+          <a href="#home" class="nav-link active">Trang chủ</a>
+          <a href="#learning" class="nav-link">Học tập</a>
+          <a href="#career" class="nav-link">Nghề nghiệp</a>
+          <a href="#community" class="nav-link">Cộng đồng</a>
+          <a href="#wellbeing" class="nav-link">Hỗ trợ</a>
+
+          <!-- Mobile Auth Actions -->
+          <div class="nav-mobile-actions">
+            <a href="login.html" class="btn btn-outline btn-block js-portal-guest-only">Đăng nhập</a>
+            <a href="login.html?tab=register" class="btn btn-primary btn-block js-portal-guest-only">Đăng ký</a>
+            <a href="dashboard.html" class="btn btn-primary btn-block js-portal-user-only hidden">Vào Không gian sinh viên</a>
+          </div>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="nav-actions">
+          <button type="button" class="nav-search-btn js-open-palette" id="searchTrigger" aria-label="Tìm kiếm toàn cục (Ctrl + K)" title="Tìm kiếm & Trợ lý AI (Ctrl + K)">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="header-tool-btn js-theme-toggle" aria-label="Chuyển chế độ Sáng/Tối" title="Bật/tắt chế độ tối">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <a href="login.html" class="btn btn-outline btn-sm js-portal-guest-only">Đăng nhập</a>
+          <a href="login.html?tab=register" class="btn btn-primary btn-sm js-portal-guest-only">Đăng ký</a>
+          <a href="dashboard.html" class="btn btn-primary btn-sm js-portal-user-only hidden">
+            <span class="nav-avatar" style="width:24px;height:24px;font-size:0.7rem;" data-user-initials>CM</span>
+            <span data-user-short-name>Dashboard</span>
+          </a>
+
+          <!-- Mobile Hamburger Menu -->
+          <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav-toggle-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         02. HERO SECTION
+         ====================================================================== -->
+    <section class="hero-landing" id="home">
+      <span class="hero-shape hero-shape-1" aria-hidden="true"></span>
+      <span class="hero-shape hero-shape-2" aria-hidden="true"></span>
+      <span class="hero-shape hero-shape-3" aria-hidden="true"></span>
+      <span class="hero-shape hero-shape-4" aria-hidden="true"></span>
+
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Hero Left Copy -->
+          <div class="hero-content">
+            <div class="hero-badge">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <span>Nền tảng toàn diện dành cho sinh viên Việt Nam</span>
+            </div>
+
+            <h1 class="hero-title">Người Bạn Đồng Hành Trong Cuộc Sống Đại Học</h1>
+
+            <p class="hero-subtitle">
+              Học tập tốt hơn - Quản lý cuộc sống thông minh hơn - Kết nối cộng đồng rộng lớn hơn
+            </p>
+
+            <div class="hero-actions">
+              <a href="login.html" class="btn btn-lg hero-btn-primary">
+                <span>Bắt đầu ngay</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#learning" class="btn btn-lg hero-btn-outline">
+                <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                <span>Tìm hiểu thêm</span>
+              </a>
+            </div>
+
+            <!-- Animated Stats -->
+            <div class="hero-stats-grid" aria-label="Thống kê nền tảng">
+              <div class="hero-stat-pill">
+                <span class="hero-meta-value" data-count="10000" data-suffix="+">10,000+</span>
+                <span class="hero-meta-label">Sinh viên</span>
+              </div>
+              <div class="hero-stat-pill">
+                <span class="hero-meta-value" data-count="50" data-suffix="+">50+</span>
+                <span class="hero-meta-label">Trường đại học</span>
+              </div>
+              <div class="hero-stat-pill">
+                <span class="hero-meta-value" data-count="500" data-suffix="+">500+</span>
+                <span class="hero-meta-label">Nhóm học tập</span>
+              </div>
+              <div class="hero-stat-pill">
+                <span class="hero-meta-value" data-count="1000" data-suffix="+">1,000+</span>
+                <span class="hero-meta-label">Cơ hội việc làm</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right Preview Card -->
+          <div class="hero-visual">
+            <div class="hero-visual-wrap">
+              <div class="hero-floating-chip hero-chip-top">
+                <span class="avatar avatar-sm bg-secondary-soft text-secondary">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <div class="text-xs text-light">GPA tích lũy</div>
+                  <div class="font-bold text-dark">3.78 / 4.00</div>
+                </div>
+              </div>
+
+              <div class="hero-preview-card">
+                <div class="hero-preview-header">
+                  <div>
+                    <div class="text-xs text-light font-semibold">BẢNG ĐIỀU KHIỂN SINH VIÊN</div>
+                    <h4 class="mt-1">Hôm nay của bạn</h4>
+                  </div>
+                  <span class="badge badge-secondary badge-dot">Học kỳ I</span>
+                </div>
+
+                <div class="hero-preview-item">
+                  <span class="hero-preview-icon bg-primary-soft text-primary">
+                    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1">
+                    <div class="font-semibold text-dark">Cấu trúc dữ liệu &amp; Giải thuật</div>
+                    <div class="text-xs text-light">08:00 - 10:30 • Phòng B2-304</div>
+                  </div>
+                  <span class="badge badge-primary">Sắp diễn ra</span>
+                </div>
+
+                <div class="hero-preview-item">
+                  <span class="hero-preview-icon bg-accent-soft text-accent">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1">
+                    <div class="font-semibold text-dark">Nộp báo cáo Nhập môn AI</div>
+                    <div class="text-xs text-light">Hạn chót: 23:59 hôm nay</div>
+                  </div>
+                  <span class="badge badge-accent">Ưu tiên</span>
+                </div>
+
+                <div class="hero-preview-item">
+                  <span class="hero-preview-icon bg-secondary-soft text-secondary">
+                    <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1">
+                    <div class="font-semibold text-dark">Ngân sách tháng này</div>
+                    <div class="text-xs text-light">Đã chi 2.400.000₫ / 4.000.000₫</div>
+                  </div>
+                  <span class="badge badge-secondary">An toàn</span>
+                </div>
+
+                <div class="mt-4">
+                  <div class="flex items-center justify-between text-xs text-light mb-2">
+                    <span>Tiến độ mục tiêu tuần</span>
+                    <span class="font-semibold text-primary">78%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" style="width: 78%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-floating-chip hero-chip-bottom">
+                <span class="avatar avatar-sm bg-lavender-soft text-lavender">
+                  <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <div class="text-xs text-light">Nhóm học tập</div>
+                  <div class="font-bold text-dark">128 thành viên online</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         03. QUICK ACCESS — 8 Utilities
+         ====================================================================== -->
+    <section class="section section-white" id="learning">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Tiện ích toàn diện</span>
+          <h2 class="section-title">Truy cập nhanh 8 công cụ thiết yếu</h2>
+          <p class="section-subtitle">
+            Mọi công cụ phục vụ việc học, quản lý sinh hoạt và phát triển bản thân của sinh viên được tích hợp gọn gàng tại một nơi duy nhất.
+          </p>
+        </div>
+
+        <div class="quick-access-grid">
+          <a href="learning.html#sandbox-section" class="quick-access-card">
+            <span class="quick-access-icon">
+              <i class="fa-solid fa-calendar-alt" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Thời khóa biểu</h3>
+            <p class="quick-access-desc">Giả lập xếp lịch tín chỉ, cảnh báo trùng tiết và nhắc giờ lên lớp.</p>
+          </a>
+
+          <a href="dashboard.html#tasks" class="quick-access-card">
+            <span class="quick-access-icon mint">
+              <i class="fa-solid fa-tasks" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Quản lý bài tập</h3>
+            <p class="quick-access-desc">Đếm ngược deadline đổi màu theo độ gấp và trợ thủ đổi tên file 1 chạm.</p>
+          </a>
+
+          <a href="learning.html#gpa-calculator" class="quick-access-card">
+            <span class="quick-access-icon coral">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Tính GPA &amp; Mục tiêu</h3>
+            <p class="quick-access-desc">Quy đổi điểm theo từng trường ĐH, mô phỏng cải thiện &amp; tính điểm cuối kỳ.</p>
+          </a>
+
+          <a href="life.html#finance-hub" class="quick-access-card">
+            <span class="quick-access-icon sunshine">
+              <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Quản lý tài chính</h3>
+            <p class="quick-access-desc">Hũ sinh viên, ghi chi tiêu 5 giây kiểu nhắn tin &amp; chia tiền VietQR.</p>
+          </a>
+
+          <a href="life.html#housing-hub" class="quick-access-card">
+            <span class="quick-access-icon lavender">
+              <i class="fa-solid fa-home" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Tìm nhà trọ</h3>
+            <p class="quick-access-desc">Bản đồ trọ bán kính 1–5km quanh trường &amp; ghép bạn ở ghép hợp lối sống.</p>
+          </a>
+
+          <a href="career.html" class="quick-access-card">
+            <span class="quick-access-icon">
+              <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Việc làm &amp; Xuất CV</h3>
+            <p class="quick-access-desc">Việc làm bán thời gian, học bổng, lộ trình 4 năm &amp; xuất CV 1 chạm.</p>
+          </a>
+
+          <a href="community.html#materials" class="quick-access-card">
+            <span class="quick-access-icon mint">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Kho tài liệu</h3>
+            <p class="quick-access-desc">Ngân hàng đề thi phân cấp, xem trước PDF &amp; review giảng viên.</p>
+          </a>
+
+          <a href="community.html#lost-found" class="quick-access-card">
+            <span class="quick-access-icon coral">
+              <i class="fa-solid fa-users" aria-hidden="true"></i>
+            </span>
+            <h3 class="quick-access-title">Cộng đồng &amp; Lost/Found</h3>
+            <p class="quick-access-desc">Diễn đàn Karma, tìm bạn học Study Buddy và tìm đồ thất lạc nội bộ trường.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         04. CAMPUS DIRECTORY
+         ====================================================================== -->
+    <section class="section" id="universities">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Mạng lưới đại học</span>
+          <h2 class="section-title">Khám phá các trường đại học</h2>
+          <p class="section-subtitle">
+            Kết nối cùng cộng đồng sinh viên năng động tại ngôi trường của bạn để cập nhật thông tin, tài liệu và sự kiện nội bộ nhanh nhất.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card university-card">
+            <span class="card-icon">
+              <i class="fa-solid fa-university" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">ĐH Lạc Hồng</h3>
+            <p class="university-meta">
+              <i class="fa-solid fa-user-graduate text-primary" aria-hidden="true"></i>
+              <span>18.500+ sinh viên tham gia</span>
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="badge badge-primary">Đồng Nai</span>
+              <a href="login.html" class="btn btn-soft btn-sm">Tham gia</a>
+            </div>
+          </article>
+
+          <article class="card university-card">
+            <span class="card-icon mint">
+              <i class="fa-solid fa-university" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">ĐH Bách Khoa TP.HCM</h3>
+            <p class="university-meta">
+              <i class="fa-solid fa-user-graduate text-secondary" aria-hidden="true"></i>
+              <span>28.000+ sinh viên tham gia</span>
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="badge badge-secondary">TP.HCM</span>
+              <a href="login.html" class="btn btn-soft btn-sm">Tham gia</a>
+            </div>
+          </article>
+
+          <article class="card university-card">
+            <span class="card-icon coral">
+              <i class="fa-solid fa-university" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">ĐH Kinh tế TP.HCM</h3>
+            <p class="university-meta">
+              <i class="fa-solid fa-user-graduate text-accent" aria-hidden="true"></i>
+              <span>32.000+ sinh viên tham gia</span>
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="badge badge-accent">TP.HCM</span>
+              <a href="login.html" class="btn btn-soft btn-sm">Tham gia</a>
+            </div>
+          </article>
+
+          <article class="card university-card">
+            <span class="card-icon lavender">
+              <i class="fa-solid fa-university" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">ĐH Sư phạm TP.HCM</h3>
+            <p class="university-meta">
+              <i class="fa-solid fa-user-graduate text-lavender" aria-hidden="true"></i>
+              <span>16.200+ sinh viên tham gia</span>
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="badge badge-lavender">TP.HCM</span>
+              <a href="login.html" class="btn btn-soft btn-sm">Tham gia</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         05. CAREER AND SCHOLARSHIP
+         ====================================================================== -->
+    <section class="section section-white" id="career">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Phát triển sự nghiệp</span>
+          <h2 class="section-title">Cơ hội việc làm &amp; Học bổng mới nhất</h2>
+          <p class="section-subtitle">
+            Khởi đầu hành trình nghề nghiệp vững chắc với hàng trăm vị trí thực tập, việc làm bán thời gian và học bổng giá trị dành riêng cho sinh viên.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Left: Latest Job Listings -->
+          <div class="opportunity-column">
+            <div class="flex items-center justify-between gap-3 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="stat-icon">
+                  <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <h3 class="h4">Việc làm nổi bật</h3>
+                  <p class="text-small text-muted">Cập nhật liên tục từ đối tác doanh nghiệp</p>
+                </div>
+              </div>
+              <span class="badge badge-primary">Mới nhất</span>
+            </div>
+
+            <div class="opportunity-list">
+              <article class="opportunity-card">
+                <div class="flex items-start gap-4">
+                  <span class="company-initial" style="background: linear-gradient(135deg, #3984F5, #29C6AE);">T</span>
+                  <div class="flex-1">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                      <h4 class="h5">Thực tập sinh Frontend Developer</h4>
+                      <span class="badge badge-primary">Thực tập</span>
+                    </div>
+                    <div class="text-small text-muted mt-1">TechNova Solutions</div>
+                    <div class="meta-inline">
+                      <span><i class="fa-solid fa-location-dot text-primary" aria-hidden="true"></i> Quận 1, TP.HCM</span>
+                      <span><i class="fa-solid fa-money-bill-wave text-secondary" aria-hidden="true"></i> 6 - 8 triệu/tháng</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="opportunity-card">
+                <div class="flex items-start gap-4">
+                  <span class="company-initial" style="background: linear-gradient(135deg, #FF906F, #FFD66E);">E</span>
+                  <div class="flex-1">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                      <h4 class="h5">Trợ giảng &amp; Gia sư Toán - Tin</h4>
+                      <span class="badge badge-secondary">Bán thời gian</span>
+                    </div>
+                    <div class="text-small text-muted mt-1">EduSpark Academy</div>
+                    <div class="meta-inline">
+                      <span><i class="fa-solid fa-location-dot text-primary" aria-hidden="true"></i> Bình Thạnh, TP.HCM</span>
+                      <span><i class="fa-solid fa-money-bill-wave text-secondary" aria-hidden="true"></i> 180k - 250k/giờ</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="opportunity-card">
+                <div class="flex items-start gap-4">
+                  <span class="company-initial" style="background: linear-gradient(135deg, #A993F5, #3984F5);">M</span>
+                  <div class="flex-1">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                      <h4 class="h5">Cộng tác viên Content Marketing</h4>
+                      <span class="badge badge-lavender">Làm từ xa</span>
+                    </div>
+                    <div class="text-small text-muted mt-1">MediaHub Vietnam</div>
+                    <div class="meta-inline">
+                      <span><i class="fa-solid fa-location-dot text-primary" aria-hidden="true"></i> Linh hoạt / Remote</span>
+                      <span><i class="fa-solid fa-money-bill-wave text-secondary" aria-hidden="true"></i> 4 - 6 triệu/tháng</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Latest Scholarships -->
+          <div class="opportunity-column">
+            <div class="flex items-center justify-between gap-3 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="stat-icon" style="background-color: var(--highlight-soft); color: #B78103;">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <h3 class="h4">Học bổng đang mở</h3>
+                  <p class="text-small text-muted">Cơ hội hỗ trợ học phí và nghiên cứu</p>
+                </div>
+              </div>
+              <span class="badge badge-highlight">Đang nhận hồ sơ</span>
+            </div>
+
+            <div class="opportunity-list">
+              <article class="opportunity-card">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <h4 class="h5">Học bổng Tài năng Công nghệ 2026</h4>
+                  <span class="badge badge-secondary">30.000.000₫</span>
+                </div>
+                <div class="text-small text-muted mt-1">Đơn vị cấp: Quỹ Hỗ trợ Đổi mới Sáng tạo (VinIF)</div>
+                <div class="meta-inline">
+                  <span><i class="fa-regular fa-calendar text-accent" aria-hidden="true"></i> Hạn nộp: 30/12/2026</span>
+                  <span><i class="fa-solid fa-graduation-cap text-primary" aria-hidden="true"></i> GPA từ 3.2 trở lên</span>
+                </div>
+              </article>
+
+              <article class="opportunity-card">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <h4 class="h5">Học bổng Tiếp sức đến trường</h4>
+                  <span class="badge badge-primary">15.000.000₫</span>
+                </div>
+                <div class="text-small text-muted mt-1">Đơn vị cấp: Quỹ Khuyến học &amp; Doanh nghiệp Đồng hành</div>
+                <div class="meta-inline">
+                  <span><i class="fa-regular fa-calendar text-accent" aria-hidden="true"></i> Hạn nộp: 15/12/2026</span>
+                  <span><i class="fa-solid fa-heart text-accent" aria-hidden="true"></i> Tân sinh viên vượt khó</span>
+                </div>
+              </article>
+
+              <article class="opportunity-card">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <h4 class="h5">Học bổng Trao đổi Sinh viên ASEAN</h4>
+                  <span class="badge badge-lavender">100% học phí</span>
+                </div>
+                <div class="text-small text-muted mt-1">Đơn vị cấp: Mạng lưới Đại học Đông Nam Á (AUN)</div>
+                <div class="meta-inline">
+                  <span><i class="fa-regular fa-calendar text-accent" aria-hidden="true"></i> Hạn nộp: 20/12/2026</span>
+                  <span><i class="fa-solid fa-globe text-lavender" aria-hidden="true"></i> Toàn phần 1 học kỳ</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-8">
+          <a href="login.html" class="btn btn-primary btn-lg">
+            <span>Xem tất cả cơ hội</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         06. STUDENT COMMUNITY
+         ====================================================================== -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Học cùng nhau tiến bộ hơn</span>
+          <h2 class="section-title">Cộng đồng học tập sôi nổi</h2>
+          <p class="section-subtitle">
+            Tham gia các nhóm học tập theo chuyên ngành, chia sẻ tài liệu ôn thi và giải đáp bài tập cùng hàng nghìn sinh viên trên toàn quốc.
+          </p>
+        </div>
+
+        <div class="community-layout">
+          <!-- Featured Study Groups (3 Cards) -->
+          <div class="grid-3">
+            <article class="card flex flex-col">
+              <span class="card-icon">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </span>
+              <h3 class="card-title">Lập trình &amp; Thuật toán</h3>
+              <p class="text-small text-muted mt-2 mb-4">
+                Chủ đề: Cấu trúc dữ liệu, Giải thuật, Luyện phỏng vấn IT &amp; Hackathon.
+              </p>
+              <div class="mt-auto">
+                <div class="flex items-center justify-between text-small text-light mb-4">
+                  <span><i class="fa-solid fa-users text-primary" aria-hidden="true"></i> 2.450 thành viên</span>
+                  <span class="badge badge-primary">Sôi nổi</span>
+                </div>
+                <a href="login.html" class="btn btn-outline btn-sm btn-block">Tham gia</a>
+              </div>
+            </article>
+
+            <article class="card flex flex-col">
+              <span class="card-icon mint">
+                <i class="fa-solid fa-language" aria-hidden="true"></i>
+              </span>
+              <h3 class="card-title">Chinh phục IELTS &amp; TOEIC</h3>
+              <p class="text-small text-muted mt-2 mb-4">
+                Chủ đề: Luyện Speaking mỗi tối, chữa Writing và chia sẻ bộ đề chuẩn đầu ra.
+              </p>
+              <div class="mt-auto">
+                <div class="flex items-center justify-between text-small text-light mb-4">
+                  <span><i class="fa-solid fa-users text-secondary" aria-hidden="true"></i> 3.180 thành viên</span>
+                  <span class="badge badge-secondary">Hàng ngày</span>
+                </div>
+                <a href="login.html" class="btn btn-outline btn-sm btn-block">Tham gia</a>
+              </div>
+            </article>
+
+            <article class="card flex flex-col">
+              <span class="card-icon coral">
+                <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+              </span>
+              <h3 class="card-title">Kinh tế &amp; Phân tích dữ liệu</h3>
+              <p class="text-small text-muted mt-2 mb-4">
+                Chủ đề: Kinh tế lượng, Excel nâng cao, Power BI và case study doanh nghiệp.
+              </p>
+              <div class="mt-auto">
+                <div class="flex items-center justify-between text-small text-light mb-4">
+                  <span><i class="fa-solid fa-users text-accent" aria-hidden="true"></i> 1.890 thành viên</span>
+                  <span class="badge badge-accent">Chuyên sâu</span>
+                </div>
+                <a href="login.html" class="btn btn-outline btn-sm btn-block">Tham gia</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Side: Community Stats -->
+          <aside class="community-stats-panel" aria-label="Thống kê cộng đồng">
+            <div>
+              <span class="badge badge-solid-secondary mb-3">Thống kê cộng đồng</span>
+              <h3 class="h4 text-white mb-2">Kết nối tri thức không giới hạn</h3>
+              <p class="text-small" style="color: rgba(255, 255, 255, 0.78); margin-bottom: 20px;">
+                Hàng nghìn câu hỏi học thuật được giải đáp mỗi ngày bởi cộng đồng sinh viên và mentor khóa trên.
+              </p>
+
+              <div class="community-stat-row">
+                <span class="text-small" style="color: rgba(255, 255, 255, 0.85);">Nhóm học tập hoạt động</span>
+                <strong class="h5 text-white">500+</strong>
+              </div>
+              <div class="community-stat-row">
+                <span class="text-small" style="color: rgba(255, 255, 255, 0.85);">Tài liệu đã chia sẻ</span>
+                <strong class="h5 text-white">12.800+</strong>
+              </div>
+              <div class="community-stat-row">
+                <span class="text-small" style="color: rgba(255, 255, 255, 0.85);">Thảo luận mỗi tháng</span>
+                <strong class="h5 text-white">45.000+</strong>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <a href="login.html" class="btn btn-secondary btn-block">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                <span>Tạo hoặc tìm nhóm ngay</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         07. CAMPUS EVENTS
+         ====================================================================== -->
+    <section class="section section-white" id="events">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Hoạt động ngoại khóa</span>
+          <h2 class="section-title">Sự kiện sinh viên sắp diễn ra</h2>
+          <p class="section-subtitle">
+            Đừng bỏ lỡ các hội thảo kỹ năng, ngày hội việc làm và giải đấu học thuật tại các trường đại học trên toàn quốc.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card event-card">
+            <div class="event-top">
+              <div class="event-date-badge">
+                <span class="day">12</span>
+                <span class="month">Th12</span>
+              </div>
+              <span class="tag tag-primary">Công nghệ</span>
+            </div>
+            <h3 class="card-title mb-2">Workshop: Xây dựng Portfolio &amp; CV chuẩn Tech</h3>
+            <p class="text-small text-muted mb-4">
+              <i class="fa-solid fa-location-dot text-primary" aria-hidden="true"></i> Hội trường A5, ĐH Bách Khoa TP.HCM
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-outline btn-sm btn-block">Đăng ký tham gia</a>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <div class="event-top">
+              <div class="event-date-badge" style="background-color: var(--secondary-soft); color: #169480;">
+                <span class="day">16</span>
+                <span class="month">Th12</span>
+              </div>
+              <span class="tag tag-secondary">Việc làm</span>
+            </div>
+            <h3 class="card-title mb-2">Ngày hội Việc làm &amp; Thực tập Sinh viên 2026</h3>
+            <p class="text-small text-muted mb-4">
+              <i class="fa-solid fa-location-dot text-secondary" aria-hidden="true"></i> Cơ sở B, ĐH Kinh tế TP.HCM
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-outline btn-sm btn-block">Đăng ký tham gia</a>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <div class="event-top">
+              <div class="event-date-badge" style="background-color: var(--accent-soft); color: #D95E3B;">
+                <span class="day">21</span>
+                <span class="month">Th12</span>
+              </div>
+              <span class="tag tag-accent">Cuộc thi</span>
+            </div>
+            <h3 class="card-title mb-2">UniNexo Hackathon: Giải pháp Đời sống Đại học</h3>
+            <p class="text-small text-muted mb-4">
+              <i class="fa-solid fa-location-dot text-accent" aria-hidden="true"></i> Trung tâm Đổi mới sáng tạo, ĐH Lạc Hồng
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-outline btn-sm btn-block">Đăng ký tham gia</a>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <div class="event-top">
+              <div class="event-date-badge" style="background-color: var(--lavender-soft); color: #6E54CE;">
+                <span class="day">27</span>
+                <span class="month">Th12</span>
+              </div>
+              <span class="tag tag-lavender">Kỹ năng mềm</span>
+            </div>
+            <h3 class="card-title mb-2">Talkshow: Quản lý thời gian &amp; Vượt qua áp lực thi cử</h3>
+            <p class="text-small text-muted mb-4">
+              <i class="fa-solid fa-location-dot text-lavender" aria-hidden="true"></i> Trực tuyến qua Zoom &amp; ĐH Sư phạm TP.HCM
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-outline btn-sm btn-block">Đăng ký tham gia</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         08. STUDENT LIFE
+         ====================================================================== -->
+    <section class="section" id="student-life">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Đời sống sinh viên thông minh</span>
+          <h2 class="section-title">Quản lý cuộc sống tự lập thật nhẹ nhàng</h2>
+          <p class="section-subtitle">
+            Từ chi tiêu hằng tháng, tìm nơi ở an toàn đến trao đổi giáo trình cũ — UniNexo giúp bạn tiết kiệm thời gian và tiền bạc.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card flex flex-col">
+            <span class="card-icon sunshine">
+              <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Quản lý tài chính</h3>
+            <p class="text-muted mt-2 mb-4">
+              Ghi chép thu chi chỉ trong 5 giây, phân loại tiền ăn uống, trọ, học phí và nhận cảnh báo khi sắp vượt ngân sách tháng.
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="text-small font-semibold text-primary">Tiết kiệm trung bình 20%/tháng</span>
+              <a href="login.html" class="btn btn-ghost btn-sm">Khám phá <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="card flex flex-col">
+            <span class="card-icon">
+              <i class="fa-solid fa-house-chimney" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Tìm nhà trọ</h3>
+            <p class="text-muted mt-2 mb-4">
+              Tìm phòng trọ, căn hộ ghép và ký túc xá gần khuôn viên trường với thông tin giá điện nước minh bạch và đánh giá từ sinh viên thật.
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="text-small font-semibold text-primary">1.200+ phòng xác thực</span>
+              <a href="login.html" class="btn btn-ghost btn-sm">Tìm phòng <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="card flex flex-col">
+            <span class="card-icon mint">
+              <i class="fa-solid fa-store" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Chợ sinh viên</h3>
+            <p class="text-muted mt-2 mb-4">
+              Mua bán, trao đổi giáo trình, máy tính cầm tay, đồ dùng phòng trọ và xe đạp cũ an toàn ngay trong cộng đồng sinh viên cùng trường.
+            </p>
+            <div class="card-footer mt-auto">
+              <span class="text-small font-semibold text-secondary">Giao dịch nội bộ tin cậy</span>
+              <a href="login.html" class="btn btn-ghost btn-sm">Xem chợ <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         09. STUDENT WELLBEING (Calming Lavender Accents)
+         ====================================================================== -->
+    <section class="section section-wellbeing" id="wellbeing">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow" style="color: #6E54CE;">Chăm sóc sức khỏe tinh thần</span>
+          <h2 class="section-title">Đồng hành &amp; Lắng nghe sinh viên</h2>
+          <p class="section-subtitle">
+            Đại học không chỉ có điểm số. UniNexo mang đến không gian an toàn, dịu nhẹ giúp bạn cân bằng cảm xúc và nhận được sự hỗ trợ kịp thời.
+          </p>
+        </div>
+
+        <div class="wellbeing-banner">
+          <div class="flex items-center gap-4">
+            <span class="card-icon lavender m-0">
+              <i class="fa-solid fa-spa" aria-hidden="true"></i>
+            </span>
+            <div>
+              <h3 class="h5">Bạn đang cảm thấy quá tải trước kỳ thi hay nhớ nhà?</h3>
+              <p class="text-small text-muted mb-0">Đội ngũ cố vấn và các bài tập thư giãn của chúng tôi luôn sẵn sàng đồng hành cùng bạn 24/7.</p>
+            </div>
+          </div>
+          <span class="badge badge-lavender badge-dot">Bảo mật &amp; Miễn phí cho sinh viên</span>
+        </div>
+
+        <div class="grid-3">
+          <article class="card wellbeing-card">
+            <span class="card-icon lavender">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Hướng dẫn tân sinh viên</h3>
+            <p class="text-muted mt-2 mb-6">
+              Cẩm nang từng bước cho năm nhất: làm quen tín chỉ, đăng ký môn học, hòa nhập câu lạc bộ và mẹo sống tự lập tại thành phố mới.
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-lavender btn-sm btn-block">Xem cẩm nang</a>
+            </div>
+          </article>
+
+          <article class="card wellbeing-card">
+            <span class="card-icon lavender">
+              <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Wellbeing Center</h3>
+            <p class="text-muted mt-2 mb-6">
+              Thư viện bài tập hít thở, nhật ký cảm xúc, âm thanh tập trung và đặt lịch trò chuyện cùng chuyên viên tâm lý học đường.
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-lavender btn-sm btn-block">Khám phá Wellbeing</a>
+            </div>
+          </article>
+
+          <article class="card wellbeing-card">
+            <span class="card-icon lavender">
+              <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+            </span>
+            <h3 class="card-title">Gửi yêu cầu hỗ trợ</h3>
+            <p class="text-muted mt-2 mb-6">
+              Kết nối ẩn danh hoặc trực tiếp với cố vấn học tập, phòng công tác sinh viên và quỹ hỗ trợ khẩn cấp khi bạn cần giúp đỡ.
+            </p>
+            <div class="mt-auto">
+              <a href="login.html" class="btn btn-outline btn-sm btn-block" style="border-color: var(--lavender); color: #6E54CE;">Gửi yêu cầu ngay</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       10. FOOTER (4 Columns)
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: Về UniNexo -->
+        <div>
+          <a href="index.html" class="footer-brand">
+            <img src="assets/logo.svg" alt="UniNexo" class="cm-brand-svg">
+            <span>UniNexo</span>
+          </a>
+          <h4 class="footer-title">Về UniNexo</h4>
+          <p class="footer-desc">
+            Nền tảng đồng hành toàn diện giúp sinh viên Việt Nam học tập hiệu quả, quản lý cuộc sống thông minh và kết nối cộng đồng đại học bền vững.
+          </p>
+          <div class="footer-socials" aria-label="Mạng xã hội UniNexo">
+            <a href="#home" class="footer-social-btn" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#home" class="footer-social-btn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#home" class="footer-social-btn" aria-label="YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="#home" class="footer-social-btn" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Khám phá -->
+        <div>
+          <h4 class="footer-title">Khám phá</h4>
+          <ul class="footer-links">
+            <li><a href="#learning" class="footer-link">Tiện ích học tập</a></li>
+            <li><a href="#universities" class="footer-link">Danh bạ trường đại học</a></li>
+            <li><a href="#career" class="footer-link">Việc làm &amp; Học bổng</a></li>
+            <li><a href="#community" class="footer-link">Cộng đồng nhóm học</a></li>
+            <li><a href="#events" class="footer-link">Sự kiện sinh viên</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Hỗ trợ -->
+        <div>
+          <h4 class="footer-title">Hỗ trợ</h4>
+          <ul class="footer-links">
+            <li><a href="#wellbeing" class="footer-link">Hướng dẫn tân sinh viên</a></li>
+            <li><a href="#wellbeing" class="footer-link">Wellbeing Center</a></li>
+            <li><a href="#wellbeing" class="footer-link">Gửi yêu cầu hỗ trợ</a></li>
+            <li><a href="#student-life" class="footer-link">Cẩm nang tìm nhà trọ</a></li>
+            <li><a href="login.html" class="footer-link">Trung tâm trợ giúp</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Kết nối -->
+        <div>
+          <h4 class="footer-title">Kết nối</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hotro@UniNexo.vn" class="footer-link"><i class="fa-regular fa-envelope mr-1" aria-hidden="true"></i> hotro@UniNexo.vn</a></li>
+            <li><a href="tel:19001234" class="footer-link"><i class="fa-solid fa-phone mr-1" aria-hidden="true"></i> 1900 1234 (Miễn phí)</a></li>
+            <li><span class="footer-link">TP. Hồ Chí Minh &amp; Đồng Nai</span></li>
+            <li><a href="login.html" class="footer-link">Hợp tác cùng nhà trường</a></li>
+            <li><a href="login.html" class="footer-link">Dành cho nhà tuyển dụng</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="m-0">&copy; 2026 UniNexo. Bảo lưu mọi quyền. Thiết kế dành cho sinh viên Việt Nam.</p>
+        <div class="footer-bottom-links">
+          <a href="login.html" class="footer-link">Điều khoản sử dụng</a>
+          <a href="login.html" class="footer-link">Chính sách bảo mật</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

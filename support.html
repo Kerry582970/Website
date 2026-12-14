@@ -1,0 +1,688 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hỗ trợ Sinh viên, Wellbeing &amp; Cài đặt — UniNexo</title>
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="uninexo-gsc-verified-2026">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/support.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout" id="dashboardLayout">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="dashboard-sidebar" id="dashboardSidebar" aria-label="Điều hướng chính"></aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-header">
+        <div class="header-left">
+          <button type="button" class="sidebar-toggle-mobile" id="sidebarToggleMobile" aria-label="Mở menu điều hướng">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <nav class="breadcrumb" aria-label="Đường dẫn">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="dashboard.html" class="breadcrumb-link"><i class="fa-solid fa-house"></i> Tổng quan</a></li>
+              <li class="breadcrumb-item" aria-hidden="true"><span class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></span></li>
+              <li class="breadcrumb-item"><span class="breadcrumb-current">Hỗ trợ &amp; Cài đặt</span></li>
+            </ol>
+          </nav>
+          <div class="header-search" id="headerSearch">
+            <span class="header-search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="search" class="header-search-input" placeholder="Tìm Pass Wifi, FAQ, cài đặt... (Enter mở AI)" aria-label="Tìm kiếm toàn cục">
+            <span class="header-search-shortcut">Ctrl K</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="notification-wrapper" id="notificationWrapper">
+            <button type="button" class="header-icon-btn notification-trigger" id="notificationBtn" aria-label="Thông báo" aria-expanded="false">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notification-badge">1</span>
+            </button>
+            <div class="notification-panel" id="notificationPanel">
+              <div class="notification-panel-header">
+                <span class="notification-panel-title">Thông báo Hỗ trợ</span>
+                <button type="button" class="notification-mark-read" id="markAllReadBtn">Đánh dấu đã đọc</button>
+              </div>
+              <div class="notification-list">
+                <div class="notification-item unread">
+                  <span class="notification-icon lavender"><i class="fa-solid fa-heart-pulse"></i></span>
+                  <div class="notification-body">
+                    <p class="notification-text">Đừng quên ghi <strong>Nhật ký cảm xúc</strong> và nghỉ ngơi hợp lý mùa thi nhé!</p>
+                    <span class="notification-time">Hôm nay</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-wrapper" id="profileWrapper">
+            <button type="button" class="profile-trigger" id="profileBtn" aria-expanded="false" aria-haspopup="menu">
+              <span class="avatar-status">
+                <span class="avatar avatar-sm" data-user-initials>CM</span>
+                <span class="status-dot status-online"></span>
+              </span>
+              <span class="profile-trigger-info">
+                <span class="profile-trigger-name" data-user-short-name>Sinh viên</span>
+                <span class="profile-trigger-role" data-user-role>Sinh viên</span>
+              </span>
+              <i class="fa-solid fa-chevron-down profile-chevron"></i>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" role="menu">
+              <div class="profile-dropdown-header">
+                <span class="avatar" data-user-initials>CM</span>
+                <div>
+                  <div class="profile-dropdown-name" data-user-name>Sinh viên</div>
+                  <div class="profile-dropdown-email" data-user-email>sinhvien@UniNexo.edu.vn</div>
+                </div>
+              </div>
+              <div class="profile-dropdown-menu">
+                <a href="dashboard.html" class="profile-dropdown-item"><i class="fa-solid fa-house"></i> Bảng điều khiển</a>
+                <a href="learning.html" class="profile-dropdown-item"><i class="fa-solid fa-graduation-cap"></i> Học tập &amp; GPA</a>
+                <div class="profile-dropdown-divider"></div>
+                <a href="login.html" class="profile-dropdown-item danger" data-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <section class="page-header p-6 rounded-lg" style="background:linear-gradient(135deg, rgba(169,147,245,0.16), rgba(57,132,245,0.08)); border:1px solid rgba(169,147,245,0.35);">
+          <div class="page-header-info">
+            <span class="eyebrow" style="color:#6E54CE;"><i class="fa-solid fa-life-ring"></i> Student Support, Wellbeing &amp; Cá nhân</span>
+            <h1 class="page-title">Trung tâm Hỗ trợ, Wifi &amp; Quản trị Đa trường</h1>
+            <p class="page-subtitle">Cẩm nang Tân sinh viên, tra cứu Pass Wifi, giải mã phòng học, Wellbeing ẩn danh và cấu hình tài khoản đa trường.</p>
+          </div>
+        </section>
+
+        <div class="support-subtabs flex flex-col gap-4">
+          <div class="subtabs-bar" role="tablist">
+            <button type="button" class="subtab-btn active" data-tab="fresher-guide"><i class="fa-solid fa-wifi"></i> Tân SV, Wifi &amp; Học vụ</button>
+            <button type="button" class="subtab-btn" data-tab="wellbeing-hub"><i class="fa-solid fa-heart-pulse"></i> Wellbeing &amp; Tâm sự ẩn danh</button>
+            <button type="button" class="subtab-btn" data-tab="settings-hub"><i class="fa-solid fa-user-gear"></i> Hồ sơ đa trường &amp; Bảo mật</button>
+            <button type="button" class="subtab-btn" data-tab="rbac-preview"><i class="fa-solid fa-shield-halved"></i> Phân quyền &amp; Kiểm duyệt</button>
+          </div>
+
+          <!-- Tab 1: Freshers Checklist, Wifi Lookup, Room Decoder, FAQ -->
+          <section class="subtab-panel active" id="fresher-guide">
+            <div class="dashboard-grid mb-4">
+              <div class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon"><i class="fa-solid fa-compass"></i></span>
+                    <div>
+                      <h2 class="widget-title">Cẩm nang Tân sinh viên (Checklist nhập học)</h2>
+                      <p class="widget-subtitle">Lộ trình từng bước hòa nhập đại học và phòng tránh lừa đảo</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <ul class="task-list" id="fresherChecklist"></ul>
+                  <div class="alert alert-warning m-0">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span><strong>Cảnh báo lừa đảo:</strong> Tuyệt đối không chuyển tiền cọc giữ việc làm part-time tại nhà, không giao thẻ sinh viên/CCCD cho bên lạ.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="widget-card widget-span-6" id="wifi-decoder">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon mint"><i class="fa-solid fa-wifi"></i></span>
+                    <div>
+                      <h2 class="widget-title">Tra cứu Pass Wifi &amp; Giải mã ký hiệu phòng</h2>
+                      <p class="widget-subtitle">Mật khẩu thư viện/giảng đường và công cụ đọc nhanh mã phòng</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <div class="p-3 rounded-md" style="background:var(--primary-softer);border:1px solid var(--primary-soft);">
+                    <label class="form-label text-xs" for="roomCodeInput">Giải mã ký hiệu phòng học:</label>
+                    <input type="text" id="roomCodeInput" class="form-control mb-2" value="C2-305" placeholder="VD: C2-305, A305, H6-402...">
+                    <div id="roomDecodeOutput" class="text-small"></div>
+                  </div>
+
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <strong class="text-small">Danh sách Wifi khuôn viên trường:</strong>
+                    <select id="wifiUniFilter" class="form-select" style="max-width:210px;">
+                      <option value="all">Tất cả trường</option>
+                      <option value="Đại học Lạc Hồng">ĐH Lạc Hồng</option>
+                      <option value="Đại học Bách khoa TP.HCM">ĐH Bách khoa TP.HCM</option>
+                      <option value="Đại học Kinh tế TP.HCM (UEH)">ĐH Kinh tế TP.HCM (UEH)</option>
+                    </select>
+                  </div>
+                  <div class="mini-list" id="wifiListContainer"></div>
+                  <form id="wifiAddForm" class="grid-4" style="gap:8px;">
+                    <input type="text" id="wifiAreaInput" class="form-control" placeholder="Khu vực (VD: Căng-tin)" required>
+                    <input type="text" id="wifiSsidInput" class="form-control" placeholder="Tên Wifi (SSID)" required>
+                    <input type="text" id="wifiPassInput" class="form-control" placeholder="Mật khẩu" required>
+                    <button type="submit" class="btn btn-secondary btn-sm">Cập nhật</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <div class="widget-card">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon lavender"><i class="fa-solid fa-book-bookmark"></i></span>
+                  <div>
+                    <h2 class="widget-title">Hướng dẫn Học vụ &amp; Câu hỏi thường gặp (FAQ)</h2>
+                    <p class="widget-subtitle">Tìm nhanh quy định học lại, bảo lưu, cấm thi và học phí</p>
+                  </div>
+                </div>
+                <input type="search" id="faqSearchInput" class="form-control" style="max-width:280px;" placeholder="Tìm câu hỏi FAQ...">
+              </div>
+              <div class="widget-body flex flex-col gap-3" id="faqListContainer"></div>
+            </div>
+          </section>
+
+          <!-- Tab 2: Wellbeing Center, Mood Tracker, Confessions, Emergency Contacts & Tickets -->
+          <section class="subtab-panel" id="wellbeing-hub">
+            <div class="alert alert-info mb-4">
+              <i class="fa-solid fa-circle-info"></i>
+              <span><strong>Lưu ý chuyên môn:</strong> Chức năng Wellbeing Center giúp theo dõi cảm xúc và thư giãn tinh thần, <strong>không thay thế</strong> bác sĩ hoặc chuyên gia tư vấn tâm lý chuyên môn.</span>
+            </div>
+
+            <div class="dashboard-grid mb-4">
+              <div class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon lavender"><i class="fa-solid fa-spa"></i></span>
+                    <div>
+                      <h2 class="widget-title">Thư giãn 4-7-8 &amp; Nhật ký cảm xúc</h2>
+                      <p class="widget-subtitle">Giảm căng thẳng trước kỳ thi trong 60 giây</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-4">
+                  <div class="p-4 rounded-md text-center" style="background:var(--lavender-soft);">
+                    <div id="breathingPhaseText" class="font-bold mb-3" style="color:#6E54CE;font-size:1.05rem;">Sẵn sàng thư giãn trong 1 phút</div>
+                    <button type="button" id="startBreathingBtn" class="btn btn-lavender btn-sm"><i class="fa-solid fa-lungs"></i> Bắt đầu hít thở 4-7-8</button>
+                  </div>
+                  <form id="moodLogForm" class="flex gap-2 flex-wrap">
+                    <select id="moodSelect" class="form-select" style="max-width:170px;">
+                      <option value="😊|Tích cực">😊 Tích cực</option>
+                      <option value="😐|Bình thường">😐 Bình thường</option>
+                      <option value="😮‍💨|Hơi áp lực">😮‍💨 Hơi áp lực</option>
+                      <option value="😔|Mệt mỏi">😔 Mệt mỏi</option>
+                    </select>
+                    <input type="text" id="moodNoteInput" class="form-control" style="flex:1 1 180px;" placeholder="Ghi nhanh điều làm bạn vui hoặc bận tâm...">
+                    <button type="submit" class="btn btn-primary btn-sm">Lưu</button>
+                  </form>
+                  <div class="mini-list" id="moodHistoryList"></div>
+                </div>
+              </div>
+
+              <div class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon coral"><i class="fa-solid fa-user-secret"></i></span>
+                    <div>
+                      <h2 class="widget-title">Góc Tâm sự &amp; Hỏi đáp ẩn danh</h2>
+                      <p class="widget-subtitle">Chia sẻ áp lực thi cử, định hướng ngành học hoàn toàn giấu tên</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <form id="confessionForm" class="flex flex-col gap-2">
+                    <select id="confTopicSelect" class="form-select">
+                      <option value="Áp lực thi cử">Chủ đề: Áp lực thi cử</option>
+                      <option value="Định hướng ngành học">Chủ đề: Định hướng ngành học</option>
+                      <option value="Bạn bè & Phòng trọ">Chủ đề: Bạn bè &amp; Phòng trọ</option>
+                    </select>
+                    <div class="flex gap-2">
+                      <input type="text" id="confContentInput" class="form-control" placeholder="Viết tâm sự của bạn (hiển thị dưới tên Sinh viên ẩn danh)..." required>
+                      <button type="submit" class="btn btn-lavender btn-sm">Gửi</button>
+                    </div>
+                  </form>
+                  <div class="flex flex-col gap-3" id="confessionList"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct Contact Directory (Zalo / Facebook) & Contact Form -->
+            <section class="widget-card mb-4" id="contact-directory">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon mint"><i class="fa-solid fa-address-book"></i></span>
+                  <div>
+                    <h2 class="widget-title">Liên hệ Giảng viên &amp; Hỗ trợ viên trong Trường (Zalo / Facebook)</h2>
+                    <p class="widget-subtitle">Kết nối trực tiếp qua Zalo, Facebook hoặc gửi lời nhắn nhanh qua biểu mẫu liên hệ</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body flex flex-col gap-4">
+                <div class="grid-3" style="gap:14px;">
+                  <!-- Mẫu người dùng yêu cầu: Lê Chí Khang -->
+                  <article class="card flex flex-col gap-2" style="box-shadow:var(--shadow-xs);border-color:rgba(57,132,245,0.35);">
+                    <div class="flex items-center gap-3">
+                      <span class="avatar avatar-blue">LK</span>
+                      <div>
+                        <div class="font-bold text-small">Lê Chí Khang</div>
+                        <div class="text-xs text-muted">Sinh viên • Quản trị &amp; Hỗ trợ UniNexo</div>
+                      </div>
+                    </div>
+                    <div class="text-xs text-muted"><i class="fa-solid fa-phone text-primary"></i> SĐT / Zalo: <strong>0937401578</strong></div>
+                    <div class="flex gap-2 mt-auto pt-2">
+                      <a href="https://zalo.me/0937401578" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm" style="flex:1;">
+                        <i class="fa-solid fa-comment-dots"></i> Nhắn Zalo
+                      </a>
+                      <a href="https://www.facebook.com/Khangle582970/" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-sm" style="flex:1;">
+                        <i class="fa-brands fa-facebook-f"></i> Facebook
+                      </a>
+                    </div>
+                  </article>
+
+                  <article class="card flex flex-col gap-2" style="box-shadow:var(--shadow-xs);">
+                    <div class="flex items-center gap-3">
+                      <span class="avatar avatar-mint">MQ</span>
+                      <div>
+                        <div class="font-bold text-small">TS. Nguyễn Minh Quân</div>
+                        <div class="text-xs text-muted">Giảng viên • Cố vấn Học tập Khoa CNTT</div>
+                      </div>
+                    </div>
+                    <div class="text-xs text-muted"><i class="fa-solid fa-building-columns text-secondary"></i> Văn phòng Khoa CNTT — Phòng B201</div>
+                    <div class="flex gap-2 mt-auto pt-2">
+                      <a href="https://zalo.me/0937401578" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm" style="flex:1;">
+                        <i class="fa-solid fa-comment-dots"></i> Zalo GV
+                      </a>
+                      <a href="https://www.facebook.com/Khangle582970/" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-sm" style="flex:1;">
+                        <i class="fa-brands fa-facebook-f"></i> Facebook
+                      </a>
+                    </div>
+                  </article>
+
+                  <article class="card flex flex-col gap-2" style="box-shadow:var(--shadow-xs);">
+                    <div class="flex items-center gap-3">
+                      <span class="avatar avatar-lavender">HN</span>
+                      <div>
+                        <div class="font-bold text-small">ThS. Lê Thị Hồng Nhung</div>
+                        <div class="text-xs text-muted">Giảng viên • Phụ trách Học vụ &amp; Thực tập</div>
+                      </div>
+                    </div>
+                    <div class="text-xs text-muted"><i class="fa-solid fa-building-columns text-lavender"></i> Phòng Đào tạo — Cơ sở 1</div>
+                    <div class="flex gap-2 mt-auto pt-2">
+                      <a href="https://zalo.me/0937401578" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm" style="flex:1;">
+                        <i class="fa-solid fa-comment-dots"></i> Zalo GV
+                      </a>
+                      <a href="https://www.facebook.com/Khangle582970/" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-sm" style="flex:1;">
+                        <i class="fa-brands fa-facebook-f"></i> Facebook
+                      </a>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Direct Contact Form -->
+                <form id="directContactForm" class="p-4" style="border-radius:14px;background:var(--surface-muted);border:1px solid var(--border-light);">
+                  <div class="font-bold text-small mb-3"><i class="fa-solid fa-envelope-open-text text-primary"></i> Form Liên hệ trực tiếp tới Giảng viên / Ban Hỗ trợ</div>
+                  <div class="grid-3 mb-2" style="gap:10px;">
+                    <input type="text" id="cfNameInput" class="form-control" placeholder="Họ và tên của bạn" required>
+                    <input type="text" id="cfPhoneInput" class="form-control" placeholder="Số điện thoại / Zalo của bạn" required>
+                    <select id="cfRecipientSelect" class="form-select">
+                      <option value="Lê Chí Khang (Hỗ trợ SV — 0937401578)">Gửi: Lê Chí Khang (Hỗ trợ SV)</option>
+                      <option value="TS. Nguyễn Minh Quân (Cố vấn CNTT)">Gửi: TS. Nguyễn Minh Quân</option>
+                      <option value="ThS. Lê Thị Hồng Nhung (Học vụ)">Gửi: ThS. Lê Thị Hồng Nhung</option>
+                    </select>
+                  </div>
+                  <div class="flex gap-2 flex-wrap">
+                    <input type="text" id="cfMessageInput" class="form-control" style="flex:1 1 260px;" placeholder="Nội dung cần liên hệ hoặc trao đổi..." required>
+                    <button type="submit" class="btn btn-primary btn-sm"><i class="fa-solid fa-paper-plane"></i> Gửi liên hệ</button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <!-- Emergency Contacts & Support Ticket -->
+            <div class="dashboard-grid">
+              <div class="widget-card widget-span-5">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon coral"><i class="fa-solid fa-phone-volume"></i></span>
+                    <div>
+                      <h2 class="widget-title">Đầu mối hỗ trợ khẩn cấp</h2>
+                      <p class="widget-subtitle">Liên hệ trực tiếp các phòng ban nhà trường</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-2 text-small">
+                  <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>🏥 Y tế học đường:</strong> 0251 3952 200 (Trực 24/7)</div>
+                  <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>🛡️ Bảo vệ khuôn viên:</strong> 0251 3952 113</div>
+                  <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>🎓 Phòng Công tác Sinh viên:</strong> ctsv@UniNexo.edu.vn</div>
+                  <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>💚 Tổng đài Tư vấn Tâm lý Quốc gia:</strong> 111 / 1900 1234</div>
+                </div>
+              </div>
+
+              <div class="widget-card widget-span-7">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon"><i class="fa-solid fa-headset"></i></span>
+                    <div>
+                      <h2 class="widget-title">Gửi yêu cầu hỗ trợ / Phản hồi hệ thống</h2>
+                      <p class="widget-subtitle">Tiếp nhận vấn đề học vụ, tài khoản và góp ý tính năng</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <form id="supportTicketForm" class="flex gap-2 flex-wrap">
+                    <select id="tkCatSelect" class="form-select" style="max-width:200px;">
+                      <option value="Học vụ & Đăng ký môn">Học vụ &amp; Đăng ký môn</option>
+                      <option value="Tài khoản & Phân quyền">Tài khoản &amp; Phân quyền</option>
+                      <option value="Góp ý tính năng">Góp ý tính năng</option>
+                    </select>
+                    <input type="text" id="tkSubjectInput" class="form-control" style="flex:1 1 200px;" placeholder="Nội dung yêu cầu hỗ trợ..." required>
+                    <button type="submit" class="btn btn-primary btn-sm">Gửi yêu cầu</button>
+                  </form>
+                  <div class="mini-list" id="ticketListContainer"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tab 3: Multi-Campus Profile, Theme, Export Data -->
+          <section class="subtab-panel" id="settings-hub">
+            <div class="dashboard-grid">
+              <div class="widget-card widget-span-7">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon"><i class="fa-solid fa-id-card"></i></span>
+                    <div>
+                      <h2 class="widget-title">Hồ sơ Sinh viên &amp; Chuyển Trường ĐH (Multi-Campus)</h2>
+                      <p class="widget-subtitle">Cập nhật thông tin sẽ tự động đồng bộ toàn bộ trang, quy chế GPA và Lost &amp; Found</p>
+                    </div>
+                  </div>
+                </div>
+                <form id="profileSettingsForm" class="widget-body flex flex-col gap-3">
+                  <div class="form-row">
+                    <div class="form-group m-0">
+                      <label class="form-label" for="setFullNameInput">Họ và tên</label>
+                      <input type="text" id="setFullNameInput" class="form-control" required>
+                    </div>
+                    <div class="form-group m-0">
+                      <label class="form-label" for="setStudentIdInput">Mã số sinh viên</label>
+                      <input type="text" id="setStudentIdInput" class="form-control" required>
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group m-0">
+                      <label class="form-label" for="setEmailInput">Email sinh viên</label>
+                      <input type="email" id="setEmailInput" class="form-control" required>
+                    </div>
+                    <div class="form-group m-0">
+                      <label class="form-label" for="setMajorInput">Ngành học</label>
+                      <input type="text" id="setMajorInput" class="form-control">
+                    </div>
+                  </div>
+                  <div class="form-group m-0">
+                    <label class="form-label" for="setUniversitySelect">Trường đại học đang tham gia</label>
+                    <select id="setUniversitySelect" class="form-select"></select>
+                  </div>
+                  <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Lưu hồ sơ &amp; Đồng bộ toàn hệ thống</button>
+                </form>
+              </div>
+
+              <div class="widget-card widget-span-5">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon lavender"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div>
+                      <h2 class="widget-title">Giao diện &amp; Quyền riêng tư dữ liệu</h2>
+                      <p class="widget-subtitle">Chế độ tối ban đêm, sao lưu và quản lý dữ liệu cá nhân</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <button type="button" class="btn btn-outline btn-block js-theme-toggle">
+                    <i class="fa-solid fa-moon"></i> <span class="js-theme-label">Bật / Tắt Chế độ tối</span>
+                  </button>
+                  <button type="button" class="btn btn-secondary btn-block" id="exportDataJsonBtn">
+                    <i class="fa-solid fa-file-export"></i> Sao lưu toàn bộ dữ liệu (.JSON)
+                  </button>
+                  <label class="btn btn-outline btn-block" for="restoreDataJsonInput" style="cursor:pointer;">
+                    <i class="fa-solid fa-file-import"></i> Khôi phục từ bản Sao lưu (.JSON)
+                  </label>
+                  <input type="file" id="restoreDataJsonInput" accept=".json" style="display:none;">
+                  <button type="button" class="btn btn-outline-neutral btn-block" id="testPowerSaverBtn">
+                    <i class="fa-solid fa-battery-half text-secondary"></i> Thử chế độ Tiết kiệm pin (30 phút không hoạt động)
+                  </button>
+                  <button type="button" class="btn btn-outline-neutral btn-block js-open-school-report">
+                    <i class="fa-solid fa-flag text-accent"></i> Gửi Báo cáo Vấn đề lên Nhà trường
+                  </button>
+                  <button type="button" class="btn btn-outline-neutral btn-block" id="resetAllDemoDataBtn">
+                    <i class="fa-solid fa-rotate-left"></i> Khôi phục dữ liệu mẫu ban đầu
+                  </button>
+                  <button type="button" class="btn btn-accent btn-block" data-logout>
+                    <i class="fa-solid fa-right-from-bracket"></i> Đăng xuất tài khoản
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Detailed Feature Settings Grid -->
+            <div class="dashboard-grid mt-4">
+              <!-- 1. Notification Controls -->
+              <section class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon sunshine"><i class="fa-solid fa-bell"></i></span>
+                    <div>
+                      <h2 class="widget-title">Cài đặt Thông báo (Bật / Tắt)</h2>
+                      <p class="widget-subtitle">Kiểm soát thông báo nổi (toast) và nhắc lịch theo từng nhóm chức năng</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-soft btn-sm" id="testNotifBtn"><i class="fa-solid fa-paper-plane"></i> Thử thông báo</button>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Bật toàn bộ thông báo hệ thống</div>
+                      <div class="text-xs text-muted">Tắt mục này sẽ ẩn toàn bộ thông báo nổi (trừ cảnh báo lỗi quan trọng)</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifMaster"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Nhắc lịch học &amp; Tiết sắp tới</div>
+                      <div class="text-xs text-muted">Cảnh báo trước giờ vào lớp và gợi ý báo thức sáng hôm sau</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifSchedule"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Nhắc Deadline bài tập &amp; Lịch thi</div>
+                      <div class="text-xs text-muted">Cảnh báo đổi màu khi bài tập còn dưới 24 giờ</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifDeadlines"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Thông báo Cuộc họp &amp; Đơn sinh viên (Giảng viên)</div>
+                      <div class="text-xs text-muted">Nhắc họp bộ môn, hội đồng và đơn xin nghỉ cần duyệt</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifMeetings"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Tương tác Diễn đàn 3 phân khu &amp; Karma</div>
+                      <div class="text-xs text-muted">Nhận thông báo khi có phản hồi mới hoặc điểm Karma</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifForum"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Cảnh báo Tài chính &amp; Hạn mức chi tiêu</div>
+                      <div class="text-xs text-muted">Nhắc nhở khi chi tiêu chạm ngưỡng cháy túi cuối tháng</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setNotifFinance"><span class="cm-switch-slider"></span></label>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 2. Appearance, Speed & AI Chatbot + Learning/Finance Settings -->
+              <section class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon mint"><i class="fa-solid fa-sliders"></i></span>
+                    <div>
+                      <h2 class="widget-title">Hiệu năng, Học tập &amp; Trợ lý AI</h2>
+                      <p class="widget-subtitle">Tùy chỉnh tốc độ hiển thị, cỡ chữ, Pomodoro, Chatbot AI và quyền riêng tư</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-outline-neutral btn-sm" id="resetSettingsBtn">Mặc định</button>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Chế độ Siêu mượt (Giảm chuyển động)</div>
+                      <div class="text-xs text-muted">Tắt hiệu ứng hoạt ảnh để chuyển trang và mở tính năng tức thì</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setReduceMotion"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Cỡ chữ toàn hệ thống</div>
+                      <div class="text-xs text-muted">Điều chỉnh kích thước chữ phù hợp màn hình laptop hoặc điện thoại</div>
+                    </div>
+                    <select id="setFontSize" class="form-select" style="max-width:150px;">
+                      <option value="sm">Nhỏ gọn (94%)</option>
+                      <option value="md">Tiêu chuẩn (100%)</option>
+                      <option value="lg">Dễ đọc (108%)</option>
+                    </select>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Hiện Trợ lý AI Chatbot nổi</div>
+                      <div class="text-xs text-muted">Nút trò chuyện AI hỗ trợ cả Sinh viên &amp; Giảng viên ở góc phải</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setShowChatbot"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Hiện thanh Pomodoro trên Header</div>
+                      <div class="text-xs text-muted">Đếm giờ tập trung nhanh ngay trên thanh điều hướng</div>
+                    </div>
+                    <label class="cm-switch"><input type="checkbox" id="setShowPomodoro"><span class="cm-switch-slider"></span></label>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Thời lượng Pomodoro mặc định</div>
+                      <div class="text-xs text-muted">Áp dụng cho đồng hồ tập trung trên toàn nền tảng</div>
+                    </div>
+                    <select id="setPomodoroMin" class="form-select" style="max-width:150px;">
+                      <option value="25">25 phút (Chuẩn)</option>
+                      <option value="45">45 phút (Chuyên sâu)</option>
+                      <option value="50">50 phút (Ôn thi)</option>
+                    </select>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Ngưỡng cảnh báo cấm thi &amp; Cháy túi</div>
+                      <div class="text-xs text-muted">Cảnh báo số buổi nghỉ (%) &amp; mức chi tiêu tháng (%)</div>
+                    </div>
+                    <div class="flex gap-2">
+                      <select id="setAbsencePct" class="form-select" style="width:92px;" title="Ngưỡng cấm thi">
+                        <option value="15">Nghỉ 15%</option>
+                        <option value="20">Nghỉ 20%</option>
+                        <option value="25">Nghỉ 25%</option>
+                      </select>
+                      <select id="setBurnoutPct" class="form-select" style="width:96px;" title="Ngưỡng cháy túi">
+                        <option value="70">Chi 70%</option>
+                        <option value="80">Chi 80%</option>
+                        <option value="90">Chi 90%</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Ẩn email cá nhân &amp; Cho phép ghép Study Buddy</div>
+                      <div class="text-xs text-muted">Kiểm soát quyền riêng tư trên Cộng đồng liên trường</div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <label class="text-xs flex items-center gap-1"><input type="checkbox" id="setHideEmail"> Ẩn email</label>
+                      <label class="text-xs flex items-center gap-1"><input type="checkbox" id="setAllowBuddy"> Study Buddy</label>
+                    </div>
+                  </div>
+                  <div class="cm-setting-row">
+                    <div>
+                      <div class="font-semibold text-small">Kết nối Google Search Console &amp; Google Analytics (GA4)</div>
+                      <div class="text-xs text-muted">Nhập mã xác minh GSC &amp; mã đo lường GA4 để theo dõi index Google</div>
+                    </div>
+                  </div>
+                  <div class="grid-2" style="gap:8px;">
+                    <input type="text" id="gscVerifyInput" class="form-control" placeholder="Mã Google Search Console" value="uninexo-gsc-verified-2026">
+                    <input type="text" id="ga4MeasureInput" class="form-control" placeholder="Mã GA4 (VD: G-UNINEXO26)" value="G-UNINEXO2026">
+                  </div>
+                  <button type="button" class="btn btn-soft btn-sm" id="saveGoogleTrackingBtn"><i class="fa-brands fa-google"></i> Lưu &amp; Kiểm tra kết nối Google Console / Analytics</button>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <!-- Tab 4: System RBAC & Data Scopes & Moderation Architecture -->
+          <section class="subtab-panel" id="rbac-preview">
+            <div class="dashboard-grid mb-4">
+              <div class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon"><i class="fa-solid fa-sitemap"></i></span>
+                    <div>
+                      <h2 class="widget-title">3 Phạm vi dữ liệu bảo mật đa trường</h2>
+                      <p class="widget-subtitle">Phân tách rõ dữ liệu công khai, nội bộ trường và cá nhân</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-col gap-3">
+                  <div class="p-3 rounded-md" style="background:var(--primary-softer);border-left:4px solid var(--primary);">
+                    <strong>🌐 Global Scope:</strong> Tin việc làm, học bổng doanh nghiệp, bài viết liên trường — áp dụng cho toàn hệ thống sau khi xác minh.
+                  </div>
+                  <div class="p-3 rounded-md" style="background:var(--secondary-soft);border-left:4px solid var(--secondary);">
+                    <strong>🏫 School Scope:</strong> Lost &amp; Found, thông báo trường, cẩm nang học vụ riêng — chỉ thành viên thuộc đúng trường mới truy cập.
+                  </div>
+                  <div class="p-3 rounded-md" style="background:var(--lavender-soft);border-left:4px solid var(--lavender);">
+                    <strong>🔒 Private Scope:</strong> Thu chi cá nhân, thời khóa biểu, bảng điểm GPA, nhật ký cảm xúc — chỉ chính chủ tài khoản được xem (Quản trị viên trường khác không thể truy cập).
+                  </div>
+                </div>
+              </div>
+
+              <div class="widget-card widget-span-6">
+                <div class="widget-header">
+                  <div class="widget-title-group">
+                    <span class="widget-icon mint"><i class="fa-solid fa-user-shield"></i></span>
+                    <div>
+                      <h2 class="widget-title">Hệ thống 10 Vai trò phân quyền (RBAC)</h2>
+                      <p class="widget-subtitle">Kiểm tra quyền tại máy chủ khi triển khai WordPress Core</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="widget-body flex flex-wrap gap-2">
+                  <span class="badge badge-neutral">Visitor (Xem công khai)</span>
+                  <span class="badge badge-primary">Student (Thành viên chính)</span>
+                  <span class="badge badge-secondary">Club Organizer (Quản lý CLB)</span>
+                  <span class="badge badge-lavender">Content Contributor (Đăng tài liệu)</span>
+                  <span class="badge badge-highlight">School Moderator (Duyệt nội bộ trường)</span>
+                  <span class="badge badge-primary">School Admin (Quản trị trường)</span>
+                  <span class="badge badge-secondary">Support Specialist (Tư vấn hỗ trợ)</span>
+                  <span class="badge badge-accent">Platform Moderator (Kiểm duyệt toàn sàn)</span>
+                  <span class="badge badge-lavender">Business Partner (Đối tác tuyển dụng)</span>
+                  <span class="badge badge-accent">Super Admin (Quản trị tối cao)</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

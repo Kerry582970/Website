@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trung tâm An toàn &amp; Bảo vệ Sinh viên — UniNexo</title>
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="uninexo-gsc-verified-2026">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/safety.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-layout">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="dashboard-sidebar" id="dashboardSidebar" aria-label="Điều hướng UniNexo"></aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-header">
+        <div class="header-left">
+          <button type="button" class="sidebar-toggle-mobile" id="sidebarToggleMobile" aria-label="Mở menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="header-search" id="headerSearch">
+            <span class="header-search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="search" class="header-search-input" placeholder="Tìm nhanh chức năng, phòng chống lừa đảo, y tế... (Ctrl K)" autocomplete="off">
+            <span class="header-search-shortcut">Ctrl K</span>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="notification-wrapper" id="notificationWrapper">
+            <button type="button" class="header-icon-btn notification-trigger" id="notificationBtn" aria-label="Thông báo">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notification-badge">1</span>
+            </button>
+            <div class="notification-panel" id="notificationPanel">
+              <div class="notification-panel-header">
+                <span class="notification-panel-title">Cảnh báo An toàn</span>
+                <button type="button" class="notification-mark-read" id="markAllReadBtn">Đánh dấu đã đọc</button>
+              </div>
+              <div class="notification-list">
+                <div class="notification-item unread">
+                  <span class="notification-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                  <div class="notification-body">
+                    <p class="notification-text">Cảnh giác chiêu trò <strong>tuyển CTV online đóng phí trước</strong> và <strong>cọc phòng trọ chưa xem trực tiếp</strong>.</p>
+                    <span class="notification-time">Quan trọng</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-wrapper" id="profileWrapper">
+            <button type="button" class="profile-trigger" id="profileBtn" aria-expanded="false">
+              <span class="avatar-status">
+                <span class="avatar avatar-sm" data-user-initials>CM</span>
+                <span class="status-dot status-online"></span>
+              </span>
+              <span class="profile-trigger-info">
+                <span class="profile-trigger-name" data-user-short-name>Sinh viên</span>
+                <span class="profile-trigger-role" data-user-role>Sinh viên</span>
+              </span>
+              <i class="fa-solid fa-chevron-down profile-chevron"></i>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown">
+              <div class="profile-dropdown-header">
+                <span class="avatar" data-user-initials>CM</span>
+                <div>
+                  <div class="profile-dropdown-name" data-user-name>Sinh viên</div>
+                  <div class="profile-dropdown-email" data-user-email>sinhvien@uninexo.edu.vn</div>
+                </div>
+              </div>
+              <div class="profile-dropdown-menu">
+                <a href="dashboard.html" class="profile-dropdown-item"><i class="fa-solid fa-house"></i> Tổng quan</a>
+                <a href="safety.html" class="profile-dropdown-item"><i class="fa-solid fa-shield-heart"></i> An toàn &amp; Bảo vệ SV</a>
+                <a href="support.html#settings-hub" class="profile-dropdown-item"><i class="fa-solid fa-sliders"></i> Cài đặt chi tiết</a>
+                <div class="profile-dropdown-divider"></div>
+                <a href="login.html" class="profile-dropdown-item danger" data-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <!-- Hero Banner -->
+        <section class="page-header p-6 rounded-lg" style="background:linear-gradient(135deg, rgba(255,144,111,0.14), rgba(57,132,245,0.12)); border:1px solid rgba(255,144,111,0.32);">
+          <div class="page-header-info">
+            <span class="eyebrow"><i class="fa-solid fa-shield-heart text-accent"></i> UniNexo SafeCampus • Bảo vệ Sinh viên 24/7</span>
+            <h1 class="page-title">Trung tâm An toàn, Giảng dạy Kỹ năng &amp; Bảo vệ Sinh viên</h1>
+            <p class="page-subtitle">Trang bị kiến thức và công cụ hỗ trợ sinh viên phòng tránh lừa đảo, bạo lực học đường, vượt qua khó khăn tài chính, bệnh tật và kết nối khẩn cấp 24/7.</p>
+          </div>
+          <div class="page-actions">
+            <a href="#safety-hotline" class="btn btn-accent btn-sm"><i class="fa-solid fa-phone-volume"></i> Gọi Khẩn cấp 24/7</a>
+            <button type="button" class="btn btn-outline btn-sm js-open-school-report"><i class="fa-solid fa-flag"></i> Báo cáo Nhà trường</button>
+          </div>
+        </section>
+
+        <!-- Subtabs (Horizontally Mouse-Scrollable) -->
+        <div class="subtabs-bar" id="safetySubtabs">
+          <button type="button" class="subtab-btn active" data-subtab="anti-scam"><i class="fa-solid fa-user-shield"></i> Chống Lừa đảo</button>
+          <button type="button" class="subtab-btn" data-subtab="anti-bullying"><i class="fa-solid fa-hand-holding-heart"></i> Bạo lực học đường</button>
+          <button type="button" class="subtab-btn" data-subtab="health-support"><i class="fa-solid fa-kit-medical"></i> Y tế, Bệnh tật &amp; Khó khăn</button>
+          <button type="button" class="subtab-btn" data-subtab="safety-quiz"><i class="fa-solid fa-graduation-cap"></i> Giảng dạy Kỹ năng tự vệ</button>
+          <button type="button" class="subtab-btn" data-subtab="safety-hotline"><i class="fa-solid fa-phone-volume"></i> Đường dây nóng 24/7</button>
+        </div>
+
+        <!-- TAB 1: Anti-Scam Shield -->
+        <section class="subtab-panel active" id="anti-scam">
+          <div class="widget-card mb-4">
+            <div class="widget-header">
+              <div class="widget-title-group">
+                <span class="widget-icon coral"><i class="fa-solid fa-radar"></i></span>
+                <div>
+                  <h2 class="widget-title">Công cụ Kiểm tra Nhanh Dấu hiệu Lừa đảo (Scam Checker)</h2>
+                  <p class="widget-subtitle">Dán nội dung tin tuyển dụng, tin nhắn phòng trọ hoặc tin nhắn lạ để hệ thống quét dấu hiệu rủi ro</p>
+                </div>
+              </div>
+            </div>
+            <div class="widget-body flex flex-col gap-3">
+              <textarea id="scamCheckInput" class="form-textarea" style="min-height:90px;" placeholder="VD: Tuyển CTV nhập liệu tại nhà lương 500k/ngày, cần đóng 200k phí giữ chỗ trước khi nhận việc..."></textarea>
+              <div class="flex gap-2 flex-wrap">
+                <button type="button" class="btn btn-accent btn-sm" id="runScamCheckBtn"><i class="fa-solid fa-magnifying-glass"></i> Quét dấu hiệu lừa đảo</button>
+                <button type="button" class="btn btn-soft btn-sm" id="sampleScamBtn">Dùng ví dụ thử</button>
+              </div>
+              <div id="scamCheckResult"></div>
+            </div>
+          </div>
+
+          <div class="grid-3" style="gap:16px;">
+            <article class="card flex flex-col gap-2">
+              <span class="badge badge-accent">Chiêu trò #1</span>
+              <h3 class="h6 m-0">Việc nhẹ lương cao — Đóng phí trước</h3>
+              <p class="text-xs text-muted m-0">Yêu cầu đóng phí đồng phục, phí hồ sơ, nạp tiền làm nhiệm vụ sàn thương mại điện tử để nhận hoa hồng. <strong>Nguyên tắc:</strong> Tuyệt đối không chuyển tiền trước khi đi làm.</p>
+            </article>
+            <article class="card flex flex-col gap-2">
+              <span class="badge badge-accent">Chiêu trò #2</span>
+              <h3 class="h6 m-0">Cọc phòng trọ giá rẻ bất thường</h3>
+              <p class="text-xs text-muted m-0">Đăng ảnh phòng đẹp lung linh gần trường với giá siêu rẻ rồi hối thúc chuyển tiền cọc giữ chỗ trước khi xem phòng. <strong>Nguyên tắc:</strong> Chỉ ký hợp đồng sau khi xem phòng &amp; kiểm tra giấy tờ chủ trọ.</p>
+            </article>
+            <article class="card flex flex-col gap-2">
+              <span class="badge badge-accent">Chiêu trò #3</span>
+              <h3 class="h6 m-0">Giả danh Công an / Nhà trường gọi Video</h3>
+              <p class="text-xs text-muted m-0">Đe dọa liên quan vụ án hoặc báo sai thông tin học phí, yêu cầu chuyển tiền "chứng minh tài chính" hoặc cài app lạ. <strong>Nguyên tắc:</strong> Ngắt máy ngay và xác minh qua Phòng Công tác SV.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- TAB 2: Anti-Bullying & Harassment -->
+        <section class="subtab-panel" id="anti-bullying">
+          <div class="dashboard-grid">
+            <section class="widget-card widget-span-6">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon lavender"><i class="fa-solid fa-shield-halved"></i></span>
+                  <div>
+                    <h2 class="widget-title">Nhận diện &amp; Ứng phó Bạo lực học đường</h2>
+                    <p class="widget-subtitle">Không im lặng — Bạn luôn có nhà trường và pháp luật bảo vệ</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body flex flex-col gap-3 text-small">
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>1. Bạo lực tinh thần &amp; Bắt nạt mạng (Cyberbullying):</strong> Xúc phạm danh dự, tung tin đồn, cô lập trong nhóm lớp. <em>Cách xử lý:</em> Chụp màn hình đầy đủ thời gian, tài khoản làm bằng chứng và chặn tương tác.</div>
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>2. Đe dọa thể chất hoặc Quấy rối:</strong> Di chuyển ngay đến nơi đông người, phòng bảo vệ hoặc văn phòng khoa; gọi ngay đường dây nóng bảo vệ trường hoặc <strong>113</strong>.</div>
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>3. Quyền được bảo mật danh tính:</strong> Khi gửi báo cáo ẩn danh bên cạnh, thông tin của bạn được mã hóa bảo mật và chỉ Ban An toàn Học đường tiếp cận.</div>
+              </div>
+            </section>
+
+            <section class="widget-card widget-span-6">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon coral"><i class="fa-solid fa-user-secret"></i></span>
+                  <div>
+                    <h2 class="widget-title">Báo cáo Khẩn cấp / Ẩn danh 100%</h2>
+                    <p class="widget-subtitle">Gửi trực tiếp tới Tổ Bảo vệ &amp; Tư vấn Tâm lý Nhà trường</p>
+                  </div>
+                </div>
+              </div>
+              <form id="safetyIncidentForm" class="widget-body flex flex-col gap-3">
+                <select id="siTypeSelect" class="form-select">
+                  <option value="Bạo lực học đường / Đe dọa">Bạo lực học đường / Đe dọa</option>
+                  <option value="Quấy rối / Bắt nạt qua mạng">Quấy rối / Bắt nạt qua mạng</option>
+                  <option value="Phát hiện đối tượng lừa đảo sinh viên">Phát hiện đối tượng lừa đảo sinh viên</option>
+                  <option value="Cần can thiệp bảo vệ khẩn cấp">Cần can thiệp bảo vệ khẩn cấp</option>
+                </select>
+                <input type="text" id="siLocationInput" class="form-control" placeholder="Địa điểm / Nhóm mạng xã hội xảy ra sự việc..." required>
+                <textarea id="siDetailInput" class="form-textarea" style="min-height:95px;" placeholder="Mô tả sự việc và thông tin bạn muốn nhà trường hỗ trợ..." required></textarea>
+                <label class="form-check text-xs">
+                  <input type="checkbox" id="siAnonCheck" checked>
+                  <span>Giữ bí mật tuyệt đối danh tính người báo cáo (Ẩn danh 100%)</span>
+                </label>
+                <button type="submit" class="btn btn-accent"><i class="fa-solid fa-paper-plane"></i> Gửi báo cáo Bảo vệ Khẩn cấp</button>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <!-- TAB 3: Health, Illness & Hardship Support -->
+        <section class="subtab-panel" id="health-support">
+          <div class="dashboard-grid">
+            <section class="widget-card widget-span-6">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon mint"><i class="fa-solid fa-kit-medical"></i></span>
+                  <div>
+                    <h2 class="widget-title">Cẩm nang Y tế, Bệnh tật &amp; Sơ cứu nhanh</h2>
+                    <p class="widget-subtitle">Thông tin y tế học đường &amp; quyền lợi BHYT sinh viên</p>
+                  </div>
+                </div>
+              </div>
+              <div class="widget-body flex flex-col gap-3 text-small">
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>🤒 Sốt cao / Say nắng:</strong> Đưa vào nơi thoáng mát, nới lỏng quần áo, lau mát vùng trán/nách, uống oresol bù nước. Nếu sốt &gt; 39°C hoặc co giật, gọi ngay <strong>Y tế trường</strong> hoặc <strong>115</strong>.</div>
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>🤢 Ngộ độc thực phẩm:</strong> Ngưng ăn ngay, uống nhiều nước ấm/oresol, giữ lại mẫu thức ăn nghi ngờ và đến cơ sở y tế gần nhất nếu nôn ói liên tục.</div>
+                <div class="p-3 rounded-sm" style="background:var(--surface-muted);"><strong>💳 Sử dụng BHYT Sinh viên:</strong> Xuất trình ứng dụng <strong>VssID</strong> hoặc <strong>CCCD gắn chip</strong> tại nơi đăng ký khám chữa bệnh ban đầu để được hưởng 80%–100% chi phí khám chữa bệnh đúng tuyến.</div>
+              </div>
+            </section>
+
+            <section class="widget-card widget-span-6">
+              <div class="widget-header">
+                <div class="widget-title-group">
+                  <span class="widget-icon sunshine"><i class="fa-solid fa-hands-holding-circle"></i></span>
+                  <div>
+                    <h2 class="widget-title">Đăng ký Hỗ trợ Sinh viên Khó khăn</h2>
+                    <p class="widget-subtitle">Quỹ học bổng vượt khó, miễn giảm học phí, vay vốn &amp; tư vấn tâm lý</p>
+                  </div>
+                </div>
+              </div>
+              <form id="hardshipSupportForm" class="widget-body flex flex-col gap-3">
+                <select id="hsNeedSelect" class="form-select">
+                  <option value="Học bổng vượt khó / Miễn giảm học phí">Học bổng vượt khó / Miễn giảm học phí</option>
+                  <option value="Hướng dẫn vay vốn SV Ngân hàng Chính sách">Hướng dẫn vay vốn SV Ngân hàng Chính sách</option>
+                  <option value="Hỗ trợ chi phí y tế / Ốm đau đột xuất">Hỗ trợ chi phí y tế / Ốm đau đột xuất</option>
+                  <option value="Đặt lịch Tư vấn Tâm lý 1-1 miễn phí">Đặt lịch Tư vấn Tâm lý 1-1 miễn phí</option>
+                </select>
+                <input type="text" id="hsPhoneInput" class="form-control" placeholder="Số điện thoại / Zalo liên hệ bảo mật..." required>
+                <textarea id="hsNoteInput" class="form-textarea" style="min-height:90px;" placeholder="Chia sẻ hoàn cảnh hoặc nhu cầu cần nhà trường/cố vấn hỗ trợ..." required></textarea>
+                <button type="submit" class="btn btn-primary"><i class="fa-solid fa-heart"></i> Gửi đăng ký nhận hỗ trợ</button>
+              </form>
+            </section>
+          </div>
+        </section>
+
+        <!-- TAB 4: Safety Education Quiz -->
+        <section class="subtab-panel" id="safety-quiz">
+          <div class="widget-card">
+            <div class="widget-header">
+              <div class="widget-title-group">
+                <span class="widget-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <div>
+                  <h2 class="widget-title">Trắc nghiệm Giảng dạy Kỹ năng Tự vệ &amp; Phòng tránh Rủi ro</h2>
+                  <p class="widget-subtitle">Thực hành 4 tình huống thực tế để kiểm tra phản xạ an toàn của bạn</p>
+                </div>
+              </div>
+            </div>
+            <div class="widget-body" id="safetyQuizContainer"></div>
+          </div>
+        </section>
+
+        <!-- TAB 5: 24/7 Emergency Hotlines -->
+        <section class="subtab-panel" id="safety-hotline">
+          <div class="grid-3" style="gap:16px;">
+            <article class="card flex flex-col gap-2" style="border-left:4px solid #EF4444;">
+              <h3 class="h5 m-0 text-accent">🚔 Công an khẩn cấp: 113</h3>
+              <p class="text-xs text-muted m-0">Gọi ngay khi gặp đe dọa an ninh, cướp giật, bạo lực nghiêm trọng hoặc phát hiện lừa đảo.</p>
+              <a href="tel:113" class="btn btn-accent btn-sm mt-auto">Gọi 113</a>
+            </article>
+            <article class="card flex flex-col gap-2" style="border-left:4px solid #10B981;">
+              <h3 class="h5 m-0 text-secondary">🚑 Cấp cứu Y tế: 115</h3>
+              <p class="text-xs text-muted m-0">Hỗ trợ cấp cứu y tế khẩn cấp 24/7 khi gặp tai nạn, ngất xỉu, ngộ độc hoặc bệnh nặng.</p>
+              <a href="tel:115" class="btn btn-secondary btn-sm mt-auto">Gọi 115</a>
+            </article>
+            <article class="card flex flex-col gap-2" style="border-left:4px solid #3984F5;">
+              <h3 class="h5 m-0 text-primary">💬 Hỗ trợ Sinh viên UniNexo</h3>
+              <p class="text-xs text-muted m-0"><strong>Lê Chí Khang (Sinh viên hỗ trợ):</strong> SĐT/Zalo 0937401578 — Kết nối nhanh với Phòng CTSV &amp; Cố vấn.</p>
+              <div class="flex gap-2 mt-auto">
+                <a href="https://zalo.me/0937401578" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm" style="flex:1;">Zalo</a>
+                <a href="https://www.facebook.com/Khangle582970/" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-sm" style="flex:1;">Facebook</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
