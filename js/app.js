@@ -76,13 +76,6 @@ const STORAGE_KEYS = Object.freeze({
 const PROTECTED_PAGES = Object.freeze([
   'dashboard.html',
   'lecturer.html',
-  'learning.html',
-  'news.html',
-  'safety.html',
-  'career.html',
-  'community.html',
-  'life.html',
-  'support.html',
 ]);
 
 const DEFAULT_SETTINGS = Object.freeze({
@@ -791,18 +784,30 @@ function checkAuthState() {
   CampusMateStore.ensureSeeded();
 
   const currentFile = getCurrentPage();
-
-  const isProtectedByAttr =
-    document.body?.dataset.protected === 'true' ||
-    document.body?.classList.contains('dashboard-body');
-
   const isProtectedByRoute = PROTECTED_PAGES.some((page) => currentFile === page.toLowerCase());
 
-  if ((isProtectedByAttr || isProtectedByRoute) && !isLoggedIn()) {
+  if (isProtectedByRoute && !isLoggedIn()) {
     const redirectTarget = encodeURIComponent(currentFile + window.location.hash);
     window.location.replace(`login.html?redirect=${redirectTarget}`);
     return false;
   }
+
+  if (isLoggedIn()) {
+    hydrateUserProfileUI(getUser());
+  } else {
+    // Cho phép Googlebot lập chỉ mục & khách trải nghiệm các trang tính năng công khai
+    document.querySelectorAll('.js-portal-guest-only').forEach((el) => el.classList.remove('hidden'));
+    document.querySelectorAll('.js-portal-user-only').forEach((el) => el.classList.add('hidden'));
+    document.querySelectorAll('[data-user-name], .sidebar-user-name, .profile-dropdown-name').forEach((el) => {
+      el.textContent = 'Khách trải nghiệm';
+    });
+    document.querySelectorAll('[data-user-role], .sidebar-user-role, .profile-trigger-role').forEach((el) => {
+      el.textContent = 'Chế độ xem trước • Đăng nhập để lưu';
+    });
+  }
+
+  return true;
+}
 
   if (isLoggedIn()) {
     hydrateUserProfileUI(getUser());
